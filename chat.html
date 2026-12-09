@@ -1,0 +1,414 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Private Chat | ONLYSMITH</title>
+
+    <meta name="description"
+          content="Start a private conversation or request a session with ONLYSMITH.">
+
+    <meta name="theme-color" content="#0b0b0b">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/chat.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body class="chat-page">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <span>ONLY</span>SMITH
+        </a>
+
+        <nav class="desktop-nav">
+            <a href="index.html">Home</a>
+            <a href="photos.html">Photos</a>
+            <a href="videos.html">Videos</a>
+            <a href="live.html">Live</a>
+            <a href="chat.html" class="active">Chat</a>
+            <a href="subscription.html">Membership</a>
+        </nav>
+
+        <a href="index.html" class="chat-back-link">
+            ← Back Home
+        </a>
+
+    </header>
+
+
+    <!-- CHAT MAIN -->
+
+    <main class="chat-main">
+
+        <section class="chat-wrapper">
+
+            <!-- CHAT HEADING -->
+
+            <div class="chat-heading">
+
+                <div class="chat-profile">
+
+                    <div class="chat-avatar">
+                        O
+                    </div>
+
+                    <div class="chat-profile-info">
+
+                        <h1>Chat With ONLYSMITH</h1>
+
+                        <p>
+                            <span class="chat-online-dot"></span>
+                            Private messaging
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <span class="private-label">
+                    🔒 PRIVATE
+                </span>
+
+            </div>
+
+
+            <!-- WELCOME MESSAGE -->
+
+            <div class="chat-welcome">
+
+                <h2>Welcome to the conversation ❤️</h2>
+
+                <p>
+                    Have a question, want to make an enquiry,
+                    or interested in booking a session?
+                    Send ONLYSMITH a private message.
+                </p>
+
+            </div>
+
+
+            <!-- VISITOR DETAILS -->
+
+            <div class="visitor-details" id="visitor-details">
+
+                <label for="visitor-name">
+                    Your display name
+                </label>
+
+                <input
+                    type="text"
+                    id="visitor-name"
+                    placeholder="Enter your name"
+                    maxlength="40"
+                    autocomplete="nickname"
+                    required
+                >
+
+                <button type="button" id="start-chat-btn">
+                    Start Conversation
+                </button>
+
+                <p id="chat-start-status" class="chat-status"></p>
+
+            </div>
+
+
+            <!-- CHAT CONVERSATION -->
+
+            <div class="chat-conversation"
+                 id="chat-conversation"
+                 hidden>
+
+
+                <!-- CONVERSATION TOOLBAR -->
+
+                <div class="chat-toolbar">
+
+                    <div class="chat-toolbar-info">
+                        <strong>Private Conversation</strong>
+                        <span>Message ONLYSMITH directly</span>
+                    </div>
+
+                    <button
+                        type="button"
+                        class="booking-toggle-btn"
+                        id="booking-toggle-btn"
+                        aria-expanded="false"
+                        aria-controls="booking-form-wrapper"
+                    >
+                        📅 Book a Session
+                    </button>
+
+                </div>
+
+
+                <!-- BOOKING FORM -->
+
+                <div class="booking-form-wrapper"
+                     id="booking-form-wrapper"
+                     hidden>
+
+                    <div class="booking-form-heading">
+
+                        <div>
+                            <span class="booking-form-label">
+                                SESSION REQUEST
+                            </span>
+
+                            <h2>Book a Session</h2>
+
+                            <p>
+                                Complete the details below to send
+                                a booking request to ONLYSMITH.
+                            </p>
+                        </div>
+
+                        <button
+                            type="button"
+                            class="booking-close-btn"
+                            id="booking-close-btn"
+                            aria-label="Close booking form"
+                        >
+                            ✕
+                        </button>
+
+                    </div>
+
+
+                    <form id="booking-form">
+
+                        <div class="booking-field">
+
+                            <label for="booking-name">
+                                Your full name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="booking-name"
+                                name="customerName"
+                                placeholder="Enter your full name"
+                                maxlength="80"
+                                autocomplete="name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="booking-field">
+
+                            <label for="booking-email">
+                                Email address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="booking-email"
+                                name="customerEmail"
+                                placeholder="Enter your email address"
+                                maxlength="120"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="booking-field">
+
+                            <label for="booking-service">
+                                What session would you like?
+                            </label>
+
+                            <input
+                                type="text"
+                                id="booking-service"
+                                name="requestedService"
+                                placeholder="Describe the session you want"
+                                maxlength="150"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="booking-fields-row">
+
+                            <div class="booking-field">
+
+                                <label for="booking-date">
+                                    Preferred date
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="booking-date"
+                                    name="preferredDate"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="booking-field">
+
+                                <label for="booking-time">
+                                    Preferred time
+                                </label>
+
+                                <input
+                                    type="time"
+                                    id="booking-time"
+                                    name="preferredTime"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="booking-field">
+
+                            <label for="booking-message">
+                                Additional details
+                                <span>(Optional)</span>
+                            </label>
+
+                            <textarea
+                                id="booking-message"
+                                name="additionalMessage"
+                                rows="4"
+                                maxlength="1000"
+                                placeholder="Tell ONLYSMITH anything important about your request..."
+                            ></textarea>
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="booking-submit-btn"
+                            id="booking-submit-btn"
+                        >
+                            Send Booking Request →
+                        </button>
+
+                        <p
+                            id="booking-status"
+                            class="chat-status"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+
+                    <div class="booking-disclaimer">
+                        <span>🔒</span>
+
+                        <p>
+                            Submitting this form sends a booking request.
+                            Your session is not confirmed until ONLYSMITH
+                            reviews and confirms the request.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- CHAT MESSAGES -->
+
+                <div class="chat-messages"
+                     id="chat-messages"
+                     aria-live="polite"
+                     aria-relevant="additions">
+
+                    <p class="chat-empty">
+                        Your conversation will appear here.
+                    </p>
+
+                </div>
+
+
+                <!-- MESSAGE FORM -->
+
+                <form class="chat-message-form"
+                      id="chat-message-form">
+
+                    <input
+                        type="text"
+                        id="chat-message-input"
+                        placeholder="Write your message..."
+                        maxlength="2000"
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button
+                        type="submit"
+                        id="send-message-btn"
+                        aria-label="Send message"
+                    >
+                        ➤
+                    </button>
+
+                </form>
+
+                <p id="message-status" class="chat-status"></p>
+
+            </div>
+
+
+            <!-- CHAT NOTICE -->
+
+            <div class="chat-notice">
+
+                <span>🔐</span>
+
+                <p>
+                    Please don't share passwords, payment card details
+                    or other sensitive personal information in chat.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="logo">
+            <span>ONLY</span>SMITH
+        </div>
+
+        <p>Official Creator Platform</p>
+
+        <p class="copyright">
+            © 2026 ONLYSMITH. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- CHAT JAVASCRIPT -->
+
+    <script type="module" src="js/chat.js"></script>
+
+</body>
+</html>

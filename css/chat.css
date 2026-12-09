@@ -1,0 +1,989 @@
+
+/* =========================================
+   ONLYSMITH
+   CHAT.CSS — COMPLETE STYLESHEET
+========================================= */
+
+
+/* =========================================
+   1. CHAT PAGE VARIABLES
+========================================= */
+
+:root {
+    --chat-bg: #0b0b0f;
+    --chat-card: #15151e;
+    --chat-card-light: #1c1c28;
+    --chat-border: rgba(255, 255, 255, 0.09);
+
+    --chat-blue: #278bff;
+    --chat-blue-light: #438fff;
+
+    --chat-purple: #8655ff;
+    --chat-purple-light: #ae55e8;
+
+    --chat-text: #ffffff;
+    --chat-muted: #a5aec1;
+
+    --chat-danger: #ff5b68;
+    --chat-success: #20c77a;
+}
+
+
+/* =========================================
+   2. PAGE BASE
+========================================= */
+
+.chat-page {
+    min-height: 100vh;
+    background: var(--chat-bg);
+    color: var(--chat-text);
+    font-family: "Inter", sans-serif;
+}
+
+.chat-page * {
+    box-sizing: border-box;
+}
+
+.chat-page button,
+.chat-page input,
+.chat-page textarea {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   3. HEADER
+========================================= */
+
+.chat-page .header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 62px;
+    padding: 0 6%;
+    background: rgba(9, 9, 13, 0.96);
+    border-bottom: 1px solid var(--chat-border);
+    backdrop-filter: blur(15px);
+}
+
+.chat-page .logo {
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.chat-page .logo span {
+    color: var(--chat-blue);
+}
+
+.chat-page .desktop-nav {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.chat-page .desktop-nav a {
+    color: #aab1c0;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.chat-page .desktop-nav a:hover,
+.chat-page .desktop-nav a.active {
+    color: var(--chat-blue);
+}
+
+.chat-back-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+    padding: 0 15px;
+    color: #ffffff;
+    border: 1px solid var(--chat-border);
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    transition: background 0.2s ease;
+}
+
+.chat-back-link:hover {
+    background: var(--chat-card-light);
+}
+
+
+/* =========================================
+   4. MAIN CHAT LAYOUT
+========================================= */
+
+.chat-main {
+    width: 100%;
+    min-height: 650px;
+    padding: 45px 20px 70px;
+}
+
+.chat-wrapper {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    overflow: hidden;
+    background: var(--chat-card);
+    border: 1px solid var(--chat-border);
+    border-radius: 19px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =========================================
+   5. CHAT HEADING
+========================================= */
+
+.chat-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 19px 20px;
+    background: #191923;
+    border-bottom: 1px solid var(--chat-border);
+}
+
+.chat-profile {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.chat-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 43px;
+    height: 43px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #278bff, #7550ff);
+    border-radius: 50%;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.chat-profile-info h1 {
+    margin: 0 0 5px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.chat-profile-info p {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0;
+    color: var(--chat-muted);
+    font-size: 10px;
+}
+
+.chat-online-dot {
+    width: 7px;
+    height: 7px;
+    background: var(--chat-success);
+    border-radius: 50%;
+    box-shadow: 0 0 9px rgba(32, 199, 122, 0.5);
+}
+
+.private-label {
+    flex-shrink: 0;
+    padding: 7px 11px;
+    color: #63aaff;
+    background: rgba(39, 139, 255, 0.12);
+    border-radius: 30px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+
+/* =========================================
+   6. WELCOME SECTION
+========================================= */
+
+.chat-welcome {
+    padding: 27px 25px 20px;
+    text-align: center;
+}
+
+.chat-welcome h2 {
+    margin: 0 0 10px;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.chat-welcome p {
+    max-width: 410px;
+    margin: 0 auto;
+    color: var(--chat-muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   7. VISITOR DETAILS
+========================================= */
+
+.visitor-details {
+    width: calc(100% - 60px);
+    max-width: 390px;
+    margin: 15px auto 28px;
+    padding: 20px;
+    background: var(--chat-card-light);
+    border: 1px solid var(--chat-border);
+    border-radius: 13px;
+}
+
+.visitor-details label,
+.booking-field label {
+    display: block;
+    margin-bottom: 9px;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.visitor-details input,
+.booking-field input,
+.booking-field textarea,
+.chat-message-form input {
+    width: 100%;
+    outline: none;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.visitor-details input {
+    min-height: 44px;
+    padding: 0 13px;
+    color: #171923;
+    background: #eaf0ff;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.visitor-details input:focus,
+.booking-field input:focus,
+.booking-field textarea:focus,
+.chat-message-form input:focus {
+    border-color: var(--chat-blue);
+    box-shadow: 0 0 0 3px rgba(39, 139, 255, 0.12);
+}
+
+#start-chat-btn {
+    width: 100%;
+    min-height: 43px;
+    margin-top: 13px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #278bff, #5365ff);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 800;
+    transition: transform 0.2s ease,
+                opacity 0.2s ease;
+}
+
+#start-chat-btn:hover {
+    transform: translateY(-2px);
+}
+
+#start-chat-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* =========================================
+   8. CHAT CONVERSATION
+========================================= */
+
+.chat-conversation {
+    border-top: 1px solid var(--chat-border);
+}
+
+.chat-conversation[hidden],
+.booking-form-wrapper[hidden] {
+    display: none !important;
+}
+
+.chat-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 19px;
+    background: #191923;
+    border-bottom: 1px solid var(--chat-border);
+}
+
+.chat-toolbar-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.chat-toolbar-info strong {
+    color: #ffffff;
+    font-size: 12px;
+}
+
+.chat-toolbar-info span {
+    color: var(--chat-muted);
+    font-size: 10px;
+}
+
+.booking-toggle-btn {
+    min-height: 38px;
+    padding: 0 13px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #7957ff, #a64fe8);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 10px;
+    font-weight: 800;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.booking-toggle-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(145, 80, 255, 0.25);
+}
+
+
+/* =========================================
+   9. CHAT MESSAGES
+========================================= */
+
+.chat-messages {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    min-height: 280px;
+    max-height: 430px;
+    padding: 20px;
+    overflow-y: auto;
+    background: #111119;
+    scroll-behavior: smooth;
+}
+
+.chat-empty {
+    align-self: center;
+    margin: auto;
+    color: #737d91;
+    font-size: 12px;
+    text-align: center;
+}
+
+.chat-message {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    max-width: 80%;
+}
+
+.chat-message.visitor {
+    align-self: flex-end;
+    align-items: flex-end;
+}
+
+.chat-message.creator {
+    align-self: flex-start;
+    align-items: flex-start;
+}
+
+.chat-message-bubble {
+    padding: 11px 14px;
+    color: #ffffff;
+    background: #292938;
+    border-radius: 13px 13px 13px 3px;
+    font-size: 12px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.chat-message.visitor .chat-message-bubble {
+    background: linear-gradient(135deg, #278bff, #5365ff);
+    border-radius: 13px 13px 3px 13px;
+}
+
+.chat-message-meta {
+    color: #788398;
+    font-size: 9px;
+}
+
+
+/* =========================================
+   10. MESSAGE INPUT
+========================================= */
+
+.chat-message-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 18px;
+    background: #191923;
+    border-top: 1px solid var(--chat-border);
+}
+
+.chat-message-form input {
+    flex: 1;
+    min-width: 0;
+    min-height: 44px;
+    padding: 0 14px;
+    color: #ffffff;
+    background: #252532;
+    border: 1px solid var(--chat-border);
+    border-radius: 9px;
+    font-size: 12px;
+}
+
+.chat-message-form input::placeholder,
+.booking-field input::placeholder,
+.booking-field textarea::placeholder {
+    color: #858da0;
+}
+
+.chat-message-form button {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #278bff, #5365ff);
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: transform 0.2s ease;
+}
+
+.chat-message-form button:hover {
+    transform: scale(1.05);
+}
+
+.chat-message-form button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   11. BOOKING FORM WRAPPER
+========================================= */
+
+.booking-form-wrapper {
+    margin: 17px;
+    padding: 20px;
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(134, 85, 255, 0.12),
+            transparent 38%
+        ),
+        #1b1a27;
+    border: 1px solid rgba(134, 85, 255, 0.3);
+    border-radius: 14px;
+    animation: bookingAppear 0.25s ease;
+}
+
+@keyframes bookingAppear {
+    from {
+        opacity: 0;
+        transform: translateY(-7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   12. BOOKING FORM HEADING
+========================================= */
+
+.booking-form-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 21px;
+}
+
+.booking-form-label {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: #b18aff;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.booking-form-heading h2 {
+    margin: 0 0 8px;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.booking-form-heading p {
+    margin: 0;
+    color: var(--chat-muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.booking-close-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 31px;
+    height: 31px;
+    color: #c0c4d1;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid var(--chat-border);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.booking-close-btn:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.14);
+}
+
+
+/* =========================================
+   13. BOOKING FIELDS
+========================================= */
+
+#booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.booking-field {
+    width: 100%;
+}
+
+.booking-field label span {
+    color: #8d96a9;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.booking-field input,
+.booking-field textarea {
+    min-height: 44px;
+    padding: 11px 13px;
+    color: #ffffff;
+    background: #252532;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.booking-field input {
+    color-scheme: dark;
+}
+
+.booking-field textarea {
+    min-height: 100px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.booking-field textarea:focus,
+.booking-field input:focus {
+    outline: none;
+    border-color: var(--chat-purple);
+    box-shadow: 0 0 0 3px rgba(134, 85, 255, 0.12);
+}
+
+
+/* =========================================
+   14. DATE AND TIME ROW
+========================================= */
+
+.booking-fields-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+}
+
+
+/* =========================================
+   15. BOOKING SUBMIT BUTTON
+========================================= */
+
+.booking-submit-btn {
+    width: 100%;
+    min-height: 46px;
+    margin-top: 3px;
+    padding: 0 15px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #7957ff, #a64fe8);
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 800;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease,
+                opacity 0.2s ease;
+}
+
+.booking-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(145, 80, 255, 0.25);
+}
+
+.booking-submit-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* =========================================
+   16. BOOKING DISCLAIMER
+========================================= */
+
+.booking-disclaimer {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin-top: 17px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.035);
+    border-radius: 8px;
+}
+
+.booking-disclaimer span {
+    font-size: 14px;
+}
+
+.booking-disclaimer p {
+    margin: 0;
+    color: #9ba4b8;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   17. STATUS MESSAGES
+========================================= */
+
+.chat-status {
+    min-height: 15px;
+    margin: 10px 0 0;
+    color: var(--chat-muted);
+    font-size: 10px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.chat-status.success {
+    color: var(--chat-success);
+}
+
+.chat-status.error {
+    color: var(--chat-danger);
+}
+
+
+/* =========================================
+   18. CHAT NOTICE
+========================================= */
+
+.chat-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 17px 20px;
+    background: #191923;
+    border-top: 1px solid var(--chat-border);
+}
+
+.chat-notice span {
+    flex-shrink: 0;
+    font-size: 14px;
+}
+
+.chat-notice p {
+    margin: 0;
+    color: #929bb0;
+    font-size: 9px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   19. FOOTER
+========================================= */
+
+.chat-page .footer {
+    margin-top: 0;
+    padding: 28px 15px;
+    background: #09090d;
+    border-top: 1px solid var(--chat-border);
+    text-align: center;
+}
+
+.chat-page .footer .logo {
+    margin-bottom: 9px;
+}
+
+.chat-page .footer p {
+    color: #858da0;
+    font-size: 11px;
+}
+
+.chat-page .footer .copyright {
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   20. SCROLLBAR
+========================================= */
+
+.chat-messages::-webkit-scrollbar {
+    width: 5px;
+}
+
+.chat-messages::-webkit-scrollbar-track {
+    background: #111119;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+    background: #39394b;
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   21. TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+
+    .chat-page .header {
+        padding: 0 4%;
+    }
+
+    .chat-page .desktop-nav {
+        gap: 13px;
+    }
+
+    .chat-page .desktop-nav a {
+        font-size: 10px;
+    }
+
+    .chat-main {
+        padding: 30px 15px 50px;
+    }
+
+    .chat-wrapper {
+        max-width: 600px;
+    }
+
+}
+
+
+/* =========================================
+   22. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+
+    .chat-page .header {
+        min-height: 58px;
+    }
+
+    .chat-page .desktop-nav {
+        display: none;
+    }
+
+    .chat-page .logo {
+        font-size: 19px;
+    }
+
+    .chat-back-link {
+        min-height: 34px;
+        padding: 0 10px;
+        font-size: 10px;
+    }
+
+    .chat-main {
+        min-height: 600px;
+        padding: 22px 10px 40px;
+    }
+
+    .chat-wrapper {
+        border-radius: 14px;
+    }
+
+    .chat-heading {
+        padding: 15px;
+    }
+
+    .chat-avatar {
+        width: 39px;
+        height: 39px;
+    }
+
+    .chat-profile-info h1 {
+        font-size: 13px;
+    }
+
+    .private-label {
+        padding: 6px 8px;
+        font-size: 8px;
+    }
+
+    .chat-welcome {
+        padding: 24px 17px 15px;
+    }
+
+    .chat-welcome h2 {
+        font-size: 15px;
+    }
+
+    .chat-welcome p {
+        font-size: 11px;
+    }
+
+    .visitor-details {
+        width: calc(100% - 32px);
+        padding: 17px;
+    }
+
+    .chat-toolbar {
+        align-items: flex-start;
+        padding: 13px;
+    }
+
+    .chat-toolbar-info strong {
+        font-size: 10px;
+    }
+
+    .chat-toolbar-info span {
+        font-size: 9px;
+    }
+
+    .booking-toggle-btn {
+        min-height: 35px;
+        padding: 0 9px;
+        font-size: 9px;
+    }
+
+    .chat-messages {
+        min-height: 250px;
+        max-height: 380px;
+        padding: 15px;
+    }
+
+    .chat-message {
+        max-width: 88%;
+    }
+
+    .chat-message-form {
+        padding: 12px;
+    }
+
+    .chat-message-form input {
+        min-height: 42px;
+        font-size: 11px;
+    }
+
+    .chat-message-form button {
+        width: 42px;
+        height: 42px;
+    }
+
+    .booking-form-wrapper {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .booking-form-heading h2 {
+        font-size: 18px;
+    }
+
+    .booking-field input,
+    .booking-field textarea {
+        font-size: 11px;
+    }
+
+    .chat-notice {
+        padding: 14px;
+    }
+
+}
+
+
+/* =========================================
+   23. SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .chat-profile {
+        gap: 9px;
+    }
+
+    .chat-profile-info h1 {
+        font-size: 11px;
+    }
+
+    .private-label {
+        font-size: 7px;
+    }
+
+    .booking-fields-row {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .chat-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .booking-toggle-btn {
+        width: 100%;
+    }
+
+}
+
+
+
+

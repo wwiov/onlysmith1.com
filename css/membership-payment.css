@@ -1,0 +1,815 @@
+
+/* =========================================
+   ONLYSMITH
+   MEMBERSHIP-PAYMENT.CSS
+   PREMIUM PAYMENT PAGE
+========================================= */
+
+
+/* =========================================
+   1. PAGE VARIABLES
+========================================= */
+
+.membership-payment-page {
+    --payment-bg: #080810;
+    --payment-card: #12121f;
+    --payment-card-light: #19192a;
+    --payment-purple: #9b5cff;
+    --payment-blue: #477bff;
+    --payment-text: #ffffff;
+    --payment-muted: #a5a5b8;
+    --payment-border: rgba(255, 255, 255, 0.09);
+
+    background: var(--payment-bg);
+    color: var(--payment-text);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+.membership-payment-page .site-header {
+    position: relative;
+    width: 100%;
+    z-index: 100;
+    background: rgba(8, 8, 16, 0.96);
+    border-bottom: 1px solid var(--payment-border);
+}
+
+.membership-payment-page .header-container {
+    width: min(1200px, 92%);
+    min-height: 82px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.membership-payment-page .logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+}
+
+.membership-payment-page .logo span {
+    color: var(--payment-purple);
+}
+
+.membership-payment-page .main-nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.membership-payment-page .main-nav a {
+    color: var(--payment-muted);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.membership-payment-page .main-nav a:hover {
+    color: var(--payment-purple);
+}
+
+.membership-payment-page .header-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 18px;
+    border-radius: 8px;
+    background: var(--payment-purple);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.membership-payment-page .header-button:hover {
+    background: #8240ed;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   3. PAYMENT HERO
+========================================= */
+
+.membership-payment-hero {
+    position: relative;
+    padding: 90px 20px 75px;
+    text-align: center;
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(133, 69, 255, 0.20),
+            transparent 55%
+        ),
+        linear-gradient(
+            135deg,
+            #101020,
+            #080810
+        );
+    border-bottom: 1px solid var(--payment-border);
+}
+
+.payment-hero-content {
+    max-width: 760px;
+    margin: auto;
+}
+
+.payment-label {
+    display: inline-block;
+    margin-bottom: 18px;
+    padding: 9px 17px;
+    border: 1px solid rgba(155, 92, 255, 0.35);
+    border-radius: 50px;
+    background: rgba(155, 92, 255, 0.10);
+    color: #c6a3ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.membership-payment-hero h1 {
+    margin: 0 0 18px;
+    color: #ffffff;
+    font-size: clamp(32px, 5vw, 55px);
+    line-height: 1.15;
+    font-weight: 900;
+}
+
+.membership-payment-hero p {
+    max-width: 600px;
+    margin: auto;
+    color: var(--payment-muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   4. MAIN PAYMENT LAYOUT
+========================================= */
+
+.membership-payment-section {
+    padding: 80px 20px;
+}
+
+.membership-payment-container {
+    width: min(1120px, 100%);
+    margin: auto;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: start;
+    gap: 35px;
+}
+
+
+/* =========================================
+   5. MEMBERSHIP SUMMARY
+========================================= */
+
+.membership-summary {
+    position: sticky;
+    top: 25px;
+    padding: 35px;
+    border: 1px solid rgba(155, 92, 255, 0.22);
+    border-radius: 18px;
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(155, 92, 255, 0.16),
+            transparent 45%
+        ),
+        var(--payment-card);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.summary-label {
+    color: #b994ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.summary-top h2 {
+    margin: 17px 0 12px;
+    font-size: 27px;
+    font-weight: 850;
+}
+
+.summary-top p {
+    margin: 0;
+    color: var(--payment-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.summary-price {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 30px 0;
+}
+
+.price-amount {
+    color: #ffffff;
+    font-size: 43px;
+    font-weight: 900;
+}
+
+.price-period {
+    color: var(--payment-muted);
+    font-size: 14px;
+}
+
+.summary-divider {
+    width: 100%;
+    height: 1px;
+    background: var(--payment-border);
+    margin-bottom: 25px;
+}
+
+.membership-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.membership-benefits li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #e4e4ed;
+    font-size: 14px;
+}
+
+.membership-benefits li span {
+    width: 23px;
+    height: 23px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: rgba(155, 92, 255, 0.16);
+    color: #bd91ff;
+    font-size: 13px;
+    font-weight: 900;
+}
+
+.summary-note {
+    margin-top: 30px;
+    padding: 17px;
+    border-left: 3px solid var(--payment-purple);
+    border-radius: 7px;
+    background: rgba(155, 92, 255, 0.08);
+    color: #c3c3d2;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.summary-note strong {
+    color: #ffffff;
+}
+
+
+/* =========================================
+   6. PAYMENT CARD
+========================================= */
+
+.membership-payment-card {
+    padding: 35px;
+    border: 1px solid var(--payment-border);
+    border-radius: 18px;
+    background: var(--payment-card);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
+}
+
+.payment-card-heading {
+    margin-bottom: 30px;
+}
+
+.step-label {
+    color: #b994ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.payment-card-heading h2 {
+    margin: 13px 0 10px;
+    font-size: 27px;
+    font-weight: 850;
+}
+
+.payment-card-heading p {
+    margin: 0;
+    color: var(--payment-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   7. BITCOIN INSTRUCTIONS
+========================================= */
+
+.bitcoin-instructions {
+    margin-bottom: 30px;
+    padding: 23px;
+    border: 1px solid rgba(255, 164, 54, 0.20);
+    border-radius: 13px;
+    background: rgba(255, 164, 54, 0.055);
+}
+
+.bitcoin-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.bitcoin-icon {
+    width: 47px;
+    height: 47px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: rgba(255, 164, 54, 0.14);
+    color: #ffae42;
+    font-size: 28px;
+    font-weight: 900;
+}
+
+.bitcoin-heading h3 {
+    margin: 0 0 5px;
+    color: #ffffff;
+    font-size: 17px;
+}
+
+.bitcoin-heading p {
+    margin: 0;
+    color: var(--payment-muted);
+    font-size: 12px;
+}
+
+.bitcoin-instructions > label {
+    display: block;
+    margin-bottom: 10px;
+    color: #e5e5ee;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.wallet-copy-row {
+    display: flex;
+    gap: 9px;
+}
+
+.wallet-copy-row input {
+    width: 100%;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid var(--payment-border);
+    border-radius: 8px;
+    outline: none;
+    background: #090912;
+    color: #ffffff;
+    font-size: 12px;
+}
+
+.copy-wallet-button {
+    flex-shrink: 0;
+    padding: 0 17px;
+    border: none;
+    border-radius: 8px;
+    background: #ff9f2e;
+    color: #17100a;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.copy-wallet-button:hover {
+    background: #ffb85e;
+}
+
+.wallet-warning {
+    margin: 12px 0 0;
+    color: #e0b77e;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   8. FORM STYLING
+========================================= */
+
+#membership-payment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    color: #f0f0f5;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px 16px;
+    border: 1px solid var(--payment-border);
+    border-radius: 9px;
+    outline: none;
+    background: #090912;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.form-group input {
+    min-height: 51px;
+}
+
+.form-group textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #66667b;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--payment-purple);
+    box-shadow: 0 0 0 3px rgba(155, 92, 255, 0.12);
+}
+
+.form-group small {
+    color: #85859b;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   9. PAYMENT CONFIRMATION
+========================================= */
+
+.payment-confirmation {
+    padding: 17px;
+    border: 1px solid var(--payment-border);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.025);
+}
+
+.confirmation-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #c7c7d4;
+    font-size: 12px;
+    line-height: 1.7;
+    cursor: pointer;
+}
+
+.confirmation-label input {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    margin-top: 2px;
+    accent-color: var(--payment-purple);
+    cursor: pointer;
+}
+
+
+/* =========================================
+   10. SUBMIT BUTTON
+========================================= */
+
+.submit-membership-button {
+    width: 100%;
+    min-height: 55px;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(
+        110deg,
+        var(--payment-purple),
+        var(--payment-blue)
+    );
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                opacity 0.3s ease;
+}
+
+.submit-membership-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(125, 83, 255, 0.25);
+}
+
+.submit-membership-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* =========================================
+   11. FORM STATUS MESSAGE
+========================================= */
+
+.membership-payment-message {
+    display: none;
+    padding: 14px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.membership-payment-message.success {
+    display: block;
+    border: 1px solid rgba(64, 190, 125, 0.25);
+    background: rgba(64, 190, 125, 0.09);
+    color: #80e0ae;
+}
+
+.membership-payment-message.error {
+    display: block;
+    border: 1px solid rgba(255, 83, 83, 0.25);
+    background: rgba(255, 83, 83, 0.09);
+    color: #ff9999;
+}
+
+
+/* =========================================
+   12. VERIFICATION NOTICE
+========================================= */
+
+.verification-notice {
+    margin-top: 32px;
+    padding: 21px;
+    border: 1px solid rgba(71, 123, 255, 0.20);
+    border-radius: 10px;
+    background: rgba(71, 123, 255, 0.06);
+}
+
+.verification-notice h3 {
+    margin: 0 0 12px;
+    color: #a9c1ff;
+    font-size: 15px;
+}
+
+.verification-notice p {
+    margin: 0 0 10px;
+    color: #b9bfd2;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.verification-notice p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   13. ALTERNATIVE PAYMENT
+========================================= */
+
+.alternative-payment {
+    margin-top: 25px;
+    padding: 22px;
+    border: 1px solid var(--payment-border);
+    border-radius: 10px;
+    background: var(--payment-card-light);
+    text-align: center;
+}
+
+.alternative-payment h3 {
+    margin: 0 0 10px;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.alternative-payment p {
+    margin: 0 0 17px;
+    color: var(--payment-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.alternative-payment-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 10px 20px;
+    border: 1px solid rgba(155, 92, 255, 0.4);
+    border-radius: 8px;
+    color: #c8a7ff;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.alternative-payment-link:hover {
+    background: var(--payment-purple);
+    color: #ffffff;
+}
+
+
+/* =========================================
+   14. FOOTER
+========================================= */
+
+.membership-payment-page .site-footer {
+    padding: 27px 20px;
+    border-top: 1px solid var(--payment-border);
+    background: #07070d;
+    text-align: center;
+}
+
+.membership-payment-page .site-footer p {
+    margin: 0;
+    color: #85859b;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   15. TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .membership-payment-container {
+        grid-template-columns: 1fr;
+        max-width: 680px;
+    }
+
+    .membership-summary {
+        position: relative;
+        top: auto;
+    }
+
+}
+
+
+/* =========================================
+   16. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 650px) {
+
+    .membership-payment-page .header-container {
+        width: 92%;
+        min-height: 75px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 15px 0;
+    }
+
+    .membership-payment-page .logo {
+        font-size: 21px;
+    }
+
+    .membership-payment-page .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 19px;
+        overflow-x: auto;
+        padding: 8px 0 2px;
+    }
+
+    .membership-payment-page .main-nav a {
+        flex-shrink: 0;
+        font-size: 12px;
+    }
+
+    .membership-payment-page .header-button {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    .membership-payment-hero {
+        padding: 65px 18px 55px;
+    }
+
+    .membership-payment-hero p {
+        font-size: 14px;
+    }
+
+    .membership-payment-section {
+        padding: 45px 15px;
+    }
+
+    .membership-summary,
+    .membership-payment-card {
+        padding: 24px 19px;
+        border-radius: 14px;
+    }
+
+    .summary-top h2 {
+        font-size: 23px;
+    }
+
+    .price-amount {
+        font-size: 37px;
+    }
+
+    .payment-card-heading h2 {
+        font-size: 23px;
+    }
+
+    .bitcoin-instructions {
+        padding: 18px 14px;
+    }
+
+    .wallet-copy-row {
+        flex-direction: column;
+    }
+
+    .wallet-copy-row input {
+        font-size: 11px;
+    }
+
+    .copy-wallet-button {
+        min-height: 43px;
+    }
+
+}
+
+
+/* =========================================
+   17. SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .membership-payment-page .main-nav {
+        gap: 13px;
+    }
+
+    .membership-payment-page .main-nav a {
+        font-size: 11px;
+    }
+
+    .membership-payment-hero h1 {
+        font-size: 30px;
+    }
+
+    .membership-summary,
+    .membership-payment-card {
+        padding: 20px 15px;
+    }
+
+    .summary-price {
+        gap: 4px;
+    }
+
+    .price-amount {
+        font-size: 33px;
+    }
+
+}
+

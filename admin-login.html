@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ONLYSMITH | Admin Login</title>
+
+    <link rel="stylesheet" href="css/admin-login.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-logo">
+            <span>ONLY</span>SMITH
+        </div>
+
+        <h1>Administrator Login</h1>
+
+        <p class="subtitle">
+            Sign in to manage your creator platform.
+        </p>
+
+        <form id="admin-login-form">
+
+            <label for="admin-email">Email Address</label>
+
+            <input
+                type="email"
+                id="admin-email"
+                placeholder="Enter administrator email"
+                required
+                autocomplete="username"
+            >
+
+            <label for="admin-password">Password</label>
+
+            <input
+                type="password"
+                id="admin-password"
+                placeholder="Enter your password"
+                required
+                autocomplete="current-password"
+            >
+
+            <button type="submit" id="login-btn">
+                Sign In
+            </button>
+
+            <p id="login-message" role="alert"></p>
+
+        </form>
+
+        <a href="index.html" class="back-home">
+            ← Back to Website
+        </a>
+
+    </div>
+
+    <script type="module" src="js/admin-auth.js"></script>
+
+</body>
+</html>
+
+
+
+

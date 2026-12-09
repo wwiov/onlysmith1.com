@@ -1,0 +1,968 @@
+/* =========================================
+   ONLYSMITH
+   VIDEOS.CSS — PREMIUM VIDEO GALLERY
+========================================= */
+
+
+/* =========================================
+   1. PAGE VARIABLES
+========================================= */
+
+.videos-page {
+    --videos-bg: #09090d;
+    --videos-surface: #12121b;
+    --videos-card: #181824;
+    --videos-border: rgba(255, 255, 255, 0.09);
+    --videos-text: #ffffff;
+    --videos-muted: #a4a4b8;
+    --videos-blue: #258bff;
+    --videos-purple: #874cff;
+
+    margin: 0;
+    background: var(--videos-bg);
+    color: var(--videos-text);
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+.videos-page * {
+    box-sizing: border-box;
+}
+
+.videos-page a {
+    text-decoration: none;
+}
+
+.videos-page button {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+.videos-page .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(9, 9, 13, 0.96);
+    border-bottom: 1px solid var(--videos-border);
+    backdrop-filter: blur(15px);
+}
+
+.videos-page .header-container {
+    width: min(1200px, 92%);
+    min-height: 76px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.videos-page .logo {
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    white-space: nowrap;
+}
+
+.videos-page .logo span {
+    color: var(--videos-blue);
+}
+
+.videos-page .main-navigation {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.videos-page .main-navigation a {
+    color: #b8b8c9;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.videos-page .main-navigation a:hover,
+.videos-page .main-navigation a.active {
+    color: var(--videos-blue);
+}
+
+.videos-page .videos-back-link {
+    padding: 11px 16px;
+    color: white;
+    border: 1px solid var(--videos-border);
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.videos-page .videos-back-link:hover {
+    background: var(--videos-card);
+    border-color: var(--videos-blue);
+}
+
+
+/* =========================================
+   3. VIDEO HERO
+========================================= */
+
+.videos-page .videos-hero {
+    position: relative;
+    min-height: 410px;
+    padding: 90px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 20% 30%,
+            rgba(37, 139, 255, 0.16),
+            transparent 38%
+        ),
+        radial-gradient(
+            circle at 80% 70%,
+            rgba(135, 76, 255, 0.15),
+            transparent 38%
+        ),
+        linear-gradient(
+            135deg,
+            #10101b,
+            #09090d
+        );
+}
+
+.videos-page .videos-hero::before {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    top: -230px;
+    right: 10%;
+    border-radius: 50%;
+    background: rgba(37, 139, 255, 0.08);
+    filter: blur(70px);
+}
+
+.videos-page .videos-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+}
+
+.videos-page .videos-eyebrow,
+.videos-page .section-eyebrow {
+    display: inline-block;
+    color: var(--videos-blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.videos-page .videos-hero h1 {
+    margin: 20px 0;
+    color: white;
+    font-size: clamp(36px, 6vw, 62px);
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.videos-page .videos-hero h1 span {
+    color: var(--videos-blue);
+}
+
+.videos-page .videos-hero p {
+    max-width: 570px;
+    margin: 0 auto;
+    color: var(--videos-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.videos-page .videos-hero-button {
+    display: inline-flex;
+    margin-top: 30px;
+    padding: 14px 24px;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: linear-gradient(
+        110deg,
+        var(--videos-blue),
+        var(--videos-purple)
+    );
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 800;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.videos-page .videos-hero-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(37, 139, 255, 0.2);
+}
+
+
+/* =========================================
+   4. GALLERY INTRODUCTION
+========================================= */
+
+.videos-page .videos-intro {
+    width: min(1200px, 92%);
+    margin: 75px auto 35px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.videos-page .videos-intro h2 {
+    margin: 12px 0;
+    color: white;
+    font-size: clamp(25px, 4vw, 34px);
+    font-weight: 800;
+}
+
+.videos-page .videos-intro p {
+    max-width: 600px;
+    margin: 0;
+    color: var(--videos-muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.videos-page .videos-gallery-count {
+    min-width: 140px;
+    padding: 17px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    background: var(--videos-surface);
+    border: 1px solid var(--videos-border);
+    border-radius: 12px;
+}
+
+.videos-page .videos-gallery-count strong {
+    color: var(--videos-blue);
+    font-size: 28px;
+}
+
+.videos-page .videos-gallery-count span {
+    color: var(--videos-muted);
+    font-size: 11px;
+}
+
+
+/* =========================================
+   5. VIDEO GALLERY SECTION
+========================================= */
+
+.videos-page .videos-gallery-section {
+    width: min(1200px, 92%);
+    margin: 0 auto 90px;
+}
+
+.videos-page .videos-filter-bar {
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.videos-page .video-filter {
+    padding: 11px 19px;
+    color: var(--videos-muted);
+    background: var(--videos-surface);
+    border: 1px solid var(--videos-border);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.videos-page .video-filter:hover {
+    color: white;
+    border-color: var(--videos-blue);
+}
+
+.videos-page .video-filter.active {
+    color: white;
+    background: linear-gradient(
+        110deg,
+        var(--videos-blue),
+        var(--videos-purple)
+    );
+    border-color: transparent;
+}
+
+
+/* =========================================
+   6. VIDEO GRID
+========================================= */
+
+.videos-page .videos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.videos-page .videos-loading,
+.videos-page .videos-empty {
+    grid-column: 1 / -1;
+    padding: 65px 20px;
+    color: var(--videos-muted);
+    text-align: center;
+    background: var(--videos-surface);
+    border: 1px solid var(--videos-border);
+    border-radius: 13px;
+}
+
+.videos-page .videos-empty h3 {
+    margin: 0 0 10px;
+    color: white;
+    font-size: 22px;
+}
+
+.videos-page .videos-empty p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   7. VIDEO CARD
+========================================= */
+
+.videos-page .video-card {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    background: var(--videos-card);
+    border: 1px solid var(--videos-border);
+    border-radius: 13px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.videos-page .video-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(37, 139, 255, 0.5);
+}
+
+.videos-page .video-card-thumbnail {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #20202b;
+}
+
+.videos-page .video-card-thumbnail img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.videos-page .video-card:hover .video-card-thumbnail img {
+    transform: scale(1.06);
+}
+
+.videos-page .video-card-info {
+    padding: 17px;
+}
+
+.videos-page .video-card-info h3 {
+    margin: 0 0 8px;
+    color: white;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.videos-page .video-card-info p {
+    margin: 0;
+    color: var(--videos-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.videos-page .video-card-footer {
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+
+/* =========================================
+   8. VIDEO ACCESS LABELS
+========================================= */
+
+.videos-page .video-access-label {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    z-index: 3;
+    padding: 7px 11px;
+    color: white;
+    background: rgba(10, 10, 16, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.videos-page .video-access-label.free {
+    color: #38e99b;
+}
+
+.videos-page .video-access-label.paid {
+    color: #d0a3ff;
+}
+
+.videos-page .video-price {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+
+/* =========================================
+   9. VIDEO PLAY BUTTON
+========================================= */
+
+.videos-page .video-play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 2;
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate(-50%, -50%);
+    color: white;
+    background: rgba(37, 139, 255, 0.9);
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 22px;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.videos-page .video-play-button:hover {
+    background: var(--videos-purple);
+    transform: translate(-50%, -50%) scale(1.12);
+}
+
+
+/* =========================================
+   10. VIDEO ACTION BUTTONS
+========================================= */
+
+.videos-page .video-watch-button,
+.videos-page .video-unlock-button {
+    padding: 10px 14px;
+    color: white;
+    background: linear-gradient(
+        110deg,
+        var(--videos-blue),
+        var(--videos-purple)
+    );
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 800;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.videos-page .video-watch-button:hover,
+.videos-page .video-unlock-button:hover {
+    opacity: 0.88;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   11. PREMIUM VIDEO LOCK
+========================================= */
+
+.videos-page .video-card.locked .video-card-thumbnail img {
+    filter: blur(7px) brightness(0.55);
+    transform: scale(1.05);
+}
+
+.videos-page .video-lock-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    text-align: center;
+    background: rgba(5, 5, 12, 0.25);
+}
+
+.videos-page .video-lock-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: rgba(135, 76, 255, 0.85);
+    border-radius: 50%;
+    font-size: 21px;
+}
+
+.videos-page .video-lock-overlay strong {
+    color: white;
+    font-size: 15px;
+}
+
+.videos-page .video-lock-overlay span {
+    color: #dddded;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   12. PREMIUM MEMBERSHIP SECTION
+========================================= */
+
+.videos-page .videos-premium-section {
+    width: min(1200px, 92%);
+    margin: 0 auto 90px;
+    padding: 65px 25px;
+    text-align: center;
+    background:
+        radial-gradient(
+            circle at 20% 50%,
+            rgba(37, 139, 255, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #171526,
+            #10101a
+        );
+    border: 1px solid rgba(135, 76, 255, 0.2);
+    border-radius: 17px;
+}
+
+.videos-page .videos-premium-content {
+    max-width: 650px;
+    margin: auto;
+}
+
+.videos-page .videos-premium-content > span {
+    color: #b99aff;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.videos-page .videos-premium-content h2 {
+    margin: 17px 0;
+    color: white;
+    font-size: clamp(25px, 4vw, 37px);
+}
+
+.videos-page .videos-premium-content p {
+    color: var(--videos-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.videos-page .videos-premium-content a {
+    display: inline-flex;
+    margin-top: 20px;
+    padding: 14px 23px;
+    color: white;
+    background: linear-gradient(
+        110deg,
+        var(--videos-blue),
+        var(--videos-purple)
+    );
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 800;
+    transition: 0.25s ease;
+}
+
+.videos-page .videos-premium-content a:hover {
+    transform: translateY(-3px);
+}
+
+
+
+/* =========================================
+   13. VIDEO VIEWER
+========================================= */
+
+/* Keep the viewer hidden when closed */
+.videos-page .video-viewer[hidden] {
+    display: none !important;
+}
+
+/* Display the viewer when opened */
+.videos-page .video-viewer.active {
+    display: flex !important;
+    position: fixed;
+    inset: 0;
+    z-index: 5000;
+    padding: 40px 20px;
+    align-items: center;
+    justify-content: center;
+    overflow-y: auto;
+    background: rgba(0, 0, 0, 0.96);
+    backdrop-filter: blur(12px);
+}
+
+.videos-page .video-viewer-content {
+    position: relative;
+    width: min(950px, 100%);
+    padding: 15px;
+    background: var(--videos-card);
+    border: 1px solid var(--videos-border);
+    border-radius: 13px;
+}
+
+.videos-page .video-viewer video {
+    display: block;
+    width: 100%;
+    max-height: 70vh;
+    background: #000;
+    border-radius: 8px;
+}
+
+.videos-page .video-viewer-info {
+    padding: 15px 5px 5px;
+}
+
+.videos-page .video-viewer-info h3 {
+    margin: 0 0 8px;
+    color: white;
+    font-size: 18px;
+}
+
+.videos-page .video-viewer-info p {
+    margin: 0;
+    color: var(--videos-muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.videos-page .video-viewer-close {
+    position: absolute;
+    top: -18px;
+    right: -18px;
+    z-index: 5;
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: #22222e;
+    border: 1px solid var(--videos-border);
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 27px;
+    line-height: 1;
+    transition: 0.25s ease;
+}
+
+.videos-page .video-viewer-close:hover {
+    background: #38384b;
+}
+
+
+/* =========================================
+   14. FOOTER
+========================================= */
+
+.videos-page .videos-footer {
+    min-height: 115px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #08080c;
+    border-top: 1px solid var(--videos-border);
+    text-align: center;
+}
+
+.videos-page .videos-footer p {
+    margin: 0;
+    color: #77778b;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   15. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .videos-page .header-container {
+        gap: 15px;
+    }
+
+    .videos-page .main-navigation {
+        gap: 13px;
+    }
+
+    .videos-page .main-navigation a {
+        font-size: 11px;
+    }
+
+    .videos-page .videos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 17px;
+    }
+
+}
+
+
+/* =========================================
+   16. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .videos-page .header-container {
+        min-height: 65px;
+        width: 94%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 12px 0;
+    }
+
+    .videos-page .logo {
+        font-size: 20px;
+    }
+
+    .videos-page .videos-back-link {
+        padding: 9px 11px;
+        font-size: 10px;
+    }
+
+    .videos-page .main-navigation {
+        width: 100%;
+        padding: 5px 0;
+        display: flex;
+        justify-content: flex-start;
+        gap: 20px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .videos-page .main-navigation::-webkit-scrollbar {
+        display: none;
+    }
+
+    .videos-page .main-navigation a {
+        flex-shrink: 0;
+        font-size: 11px;
+    }
+
+    .videos-page .videos-hero {
+        min-height: 340px;
+        padding: 70px 18px;
+    }
+
+    .videos-page .videos-hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .videos-page .videos-hero p {
+        font-size: 13px;
+    }
+
+    .videos-page .videos-intro {
+        margin-top: 55px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .videos-page .videos-gallery-count {
+        width: 100%;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .videos-page .videos-gallery-section {
+        margin-bottom: 65px;
+    }
+
+    .videos-page .videos-filter-bar {
+        gap: 8px;
+    }
+
+    .videos-page .video-filter {
+        padding: 10px 12px;
+        font-size: 10px;
+    }
+
+    .videos-page .videos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .videos-page .video-card-info {
+        padding: 12px;
+    }
+
+    .videos-page .video-card-info h3 {
+        font-size: 12px;
+    }
+
+    .videos-page .video-card-info p {
+        font-size: 10px;
+    }
+
+    .videos-page .video-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .videos-page .video-watch-button,
+    .videos-page .video-unlock-button {
+        width: 100%;
+        padding: 10px 7px;
+        font-size: 10px;
+    }
+
+    .videos-page .video-access-label {
+        top: 8px;
+        left: 8px;
+        padding: 6px 8px;
+        font-size: 8px;
+    }
+
+    .videos-page .video-play-button {
+        width: 42px;
+        height: 42px;
+        font-size: 17px;
+    }
+
+    .videos-page .video-lock-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .videos-page .video-lock-overlay strong {
+        font-size: 11px;
+    }
+
+    .videos-page .video-lock-overlay span {
+        font-size: 9px;
+    }
+
+    .videos-page .videos-premium-section {
+        margin-bottom: 60px;
+        padding: 45px 18px;
+    }
+
+    .videos-page .video-viewer {
+        padding: 35px 12px;
+    }
+
+    .videos-page .video-viewer-content {
+        padding: 9px;
+    }
+
+    .videos-page .video-viewer-close {
+        top: -14px;
+        right: -7px;
+        width: 37px;
+        height: 37px;
+        font-size: 23px;
+    }
+
+    .videos-page .video-viewer-info h3 {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =========================================
+   17. SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .videos-page .videos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .videos-page .video-card-info h3 {
+        font-size: 14px;
+    }
+
+    .videos-page .video-card-footer {
+        flex-direction: row;
+        align-items: center;
+    }
+
+}
+
+
+/* =========================================
+   18. PREMIUM VIDEO PREVIEW
+========================================= */
+
+.premium-video .video-card-thumbnail {
+    position: relative;
+    overflow: hidden;
+}
+
+.premium-video .premium-video-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(7px);
+    transform: scale(1.08);
+    opacity: 0.78;
+}
+
+.premium-video .video-lock-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    text-align: center;
+    background: rgba(10, 10, 10, 0.28);
+}
+

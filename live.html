@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Watch ONLYSMITH live broadcasts, interact and enjoy exclusive creator content.">
+
+    <title>ONLYSMITH | Live</title>
+
+    <link rel="stylesheet" href="css/live.css">
+</head>
+
+<body>
+
+    <!-- =================================
+         HEADER
+    ================================== -->
+
+    <header class="live-header">
+
+        <a href="index.html" class="logo">
+            ONLY<span>SMITH</span>
+        </a>
+
+        <span class="header-live" id="header-live">
+            ● OFFLINE
+        </span>
+
+    </header>
+
+
+    <!-- =================================
+         MAIN LIVE PAGE
+    ================================== -->
+
+    <main class="live-page">
+
+
+        <!-- =================================
+             LIVE VIDEO SECTION
+        ================================== -->
+
+        <section class="stream-section">
+
+            <div class="video-container">
+
+                <!-- LIVE VIDEO PLAYER -->
+
+                <video
+    id="live-video"
+    autoplay
+    muted
+    playsinline
+    preload="auto"
+    controlsList="nodownload noplaybackrate noremoteplayback"
+    disablePictureInPicture
+    disableRemotePlayback
+    oncontextmenu="return false;"
+    style="display: none;"
+    ></video>
+
+
+                <!-- OFFLINE PLACEHOLDER -->
+
+                <div
+                    class="video-placeholder"
+                    id="video-placeholder"
+                >
+
+                    <div class="play-icon">▶</div>
+
+                    <h2>ONLYSMITH LIVE</h2>
+
+                    <p>
+                        The broadcast is currently offline.
+                    </p>
+
+                    <small>
+                        Please check back soon ❤️
+                    </small>
+
+                </div>
+
+
+                <!-- VIDEO TOP INFORMATION -->
+
+                <div class="video-top">
+
+                    <span
+                        class="live-badge"
+                        style="display: none;"
+                    >
+                        ● LIVE
+                    </span>
+
+                    <span class="viewer-count">
+                        👁 <span id="viewer-count">0</span>
+                    </span>
+
+                </div>
+
+
+                <!-- LIKE DISPLAY -->
+
+                <div class="video-stats">
+
+                    <span>
+                        ❤️ <span id="like-count">0</span>
+                    </span>
+
+                </div>
+
+
+                <!-- CREATOR PROFILE -->
+
+                <div class="stream-profile">
+
+                    <div class="profile-avatar">
+                        OS
+                    </div>
+
+                    <div>
+
+                        <h3>ONLYSMITH</h3>
+
+                        <p>
+                            Welcome to my live room ❤️
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- STREAM ACTIONS -->
+
+                <div class="stream-actions">
+
+                    <button
+                        type="button"
+                        id="like-button"
+                        class="like-button"
+                    >
+                        ❤️ Like
+                    </button>
+
+                    <button
+                        type="button"
+                        class="tip-button"
+                        id="tip-button"
+                    >
+                        Send Tip
+                    </button>
+
+                    <button
+                        type="button"
+                        class="private-button"
+                        id="private-button"
+                    >
+                        Private Video Call
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+             LIVE SIDEBAR
+        ================================== -->
+
+        <aside class="live-sidebar">
+
+
+            <!-- CHAT HEADING -->
+
+            <div class="chat-heading">
+
+                <h2>Live Chat</h2>
+
+                <span>● Offline</span>
+
+            </div>
+
+
+            <!-- CHAT MESSAGES -->
+
+            <div
+                class="chat-messages"
+                id="chat-messages"
+            >
+
+                <div class="chat-message">
+
+                    <strong>ONLYSMITH</strong>
+
+                    <p>
+                        Welcome to my live room ❤️
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CHAT FORM -->
+
+            <form
+                id="chat-form"
+                class="chat-form"
+            >
+
+                <input
+                    type="text"
+                    id="chat-input"
+                    placeholder="Write a message..."
+                    maxlength="300"
+                    required
+                >
+
+                <button type="submit">
+                    ➤
+                </button>
+
+            </form>
+
+
+            <!-- MEMBERSHIP -->
+
+            <div class="membership-box">
+
+                <h3>Want to watch more?</h3>
+
+                <p>
+                    Become a member to access exclusive photos,
+                    videos and premium content.
+                </p>
+
+                <a
+                    href="membership.html"
+                    class="membership-button"
+                >
+                    View Membership
+                </a>
+
+            </div>
+
+
+            <!-- LIVE NOTICE -->
+
+            <div
+                class="live-notice"
+                id="live-notice"
+            >
+
+                <strong>Broadcast Offline</strong>
+
+                <p>
+                    ONLYSMITH is not live right now.
+                    Please check back later.
+                </p>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+
+    <!-- =================================
+         FIREBASE LIVE SCRIPT
+    ================================== -->
+
+    <script
+        type="module"
+        src="js/public-live.js"
+    ></script>
+
+</body>
+
+</html>

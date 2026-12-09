@@ -1,0 +1,909 @@
+
+/* =========================================
+   ONLYSMITH
+   PHOTOS.CSS — PREMIUM PHOTO GALLERY
+========================================= */
+
+
+/* =========================================
+   1. PAGE VARIABLES
+========================================= */
+
+.photos-page {
+    --photos-bg: #09090d;
+    --photos-surface: #12121b;
+    --photos-card: #181824;
+    --photos-border: rgba(255, 255, 255, 0.09);
+    --photos-text: #ffffff;
+    --photos-muted: #a4a4b8;
+    --photos-blue: #258bff;
+    --photos-purple: #874cff;
+
+    margin: 0;
+    background: var(--photos-bg);
+    color: var(--photos-text);
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+.photos-page * {
+    box-sizing: border-box;
+}
+
+.photos-page a {
+    text-decoration: none;
+}
+
+.photos-page button {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+.photos-page .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(9, 9, 13, 0.96);
+    border-bottom: 1px solid var(--photos-border);
+    backdrop-filter: blur(15px);
+}
+
+.photos-page .header-container {
+    width: min(1200px, 92%);
+    min-height: 76px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.photos-page .logo {
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    white-space: nowrap;
+}
+
+.photos-page .logo span {
+    color: var(--photos-blue);
+}
+
+.photos-page .main-navigation {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.photos-page .main-navigation a {
+    color: #b8b8c9;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.photos-page .main-navigation a:hover,
+.photos-page .main-navigation a.active {
+    color: var(--photos-blue);
+}
+
+.photos-page .photos-back-link {
+    padding: 11px 16px;
+    color: white;
+    border: 1px solid var(--photos-border);
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.photos-page .photos-back-link:hover {
+    background: var(--photos-card);
+    border-color: var(--photos-blue);
+}
+
+
+/* =========================================
+   3. PHOTO HERO
+========================================= */
+
+.photos-page .photos-hero {
+    position: relative;
+    min-height: 410px;
+    padding: 90px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 20% 30%,
+            rgba(37, 139, 255, 0.16),
+            transparent 38%
+        ),
+        radial-gradient(
+            circle at 80% 70%,
+            rgba(135, 76, 255, 0.15),
+            transparent 38%
+        ),
+        linear-gradient(
+            135deg,
+            #10101b,
+            #09090d
+        );
+}
+
+.photos-page .photos-hero::before {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    top: -230px;
+    right: 10%;
+    border-radius: 50%;
+    background: rgba(37, 139, 255, 0.08);
+    filter: blur(70px);
+}
+
+.photos-page .photos-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+}
+
+.photos-page .photos-eyebrow,
+.photos-page .section-eyebrow {
+    display: inline-block;
+    color: var(--photos-blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.photos-page .photos-hero h1 {
+    margin: 20px 0;
+    color: white;
+    font-size: clamp(36px, 6vw, 62px);
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.photos-page .photos-hero h1 span {
+    color: var(--photos-blue);
+}
+
+.photos-page .photos-hero p {
+    max-width: 570px;
+    margin: 0 auto;
+    color: var(--photos-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.photos-page .photos-hero-button {
+    display: inline-flex;
+    margin-top: 30px;
+    padding: 14px 24px;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: linear-gradient(
+        110deg,
+        var(--photos-blue),
+        var(--photos-purple)
+    );
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 800;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.photos-page .photos-hero-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(37, 139, 255, 0.2);
+}
+
+
+/* =========================================
+   4. GALLERY INTRODUCTION
+========================================= */
+
+.photos-page .photos-intro {
+    width: min(1200px, 92%);
+    margin: 75px auto 35px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.photos-page .photos-intro h2 {
+    margin: 12px 0;
+    color: white;
+    font-size: clamp(25px, 4vw, 34px);
+    font-weight: 800;
+}
+
+.photos-page .photos-intro p {
+    max-width: 600px;
+    margin: 0;
+    color: var(--photos-muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.photos-page .photos-gallery-count {
+    min-width: 140px;
+    padding: 17px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    background: var(--photos-surface);
+    border: 1px solid var(--photos-border);
+    border-radius: 12px;
+}
+
+.photos-page .photos-gallery-count strong {
+    color: var(--photos-blue);
+    font-size: 28px;
+}
+
+.photos-page .photos-gallery-count span {
+    color: var(--photos-muted);
+    font-size: 11px;
+}
+
+
+/* =========================================
+   5. GALLERY SECTION
+========================================= */
+
+.photos-page .photos-gallery-section {
+    width: min(1200px, 92%);
+    margin: 0 auto 90px;
+}
+
+.photos-page .photos-filter-bar {
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.photos-page .photo-filter {
+    padding: 11px 19px;
+    color: var(--photos-muted);
+    background: var(--photos-surface);
+    border: 1px solid var(--photos-border);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.photos-page .photo-filter:hover {
+    color: white;
+    border-color: var(--photos-blue);
+}
+
+.photos-page .photo-filter.active {
+    color: white;
+    background: linear-gradient(
+        110deg,
+        var(--photos-blue),
+        var(--photos-purple)
+    );
+    border-color: transparent;
+}
+
+
+/* =========================================
+   6. PHOTO GRID
+========================================= */
+
+.photos-page .photos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.photos-page .photos-loading,
+.photos-page .photos-empty {
+    grid-column: 1 / -1;
+    padding: 65px 20px;
+    color: var(--photos-muted);
+    text-align: center;
+    background: var(--photos-surface);
+    border: 1px solid var(--photos-border);
+    border-radius: 13px;
+}
+
+.photos-page .photos-empty h3 {
+    margin: 0 0 10px;
+    color: white;
+    font-size: 22px;
+}
+
+.photos-page .photos-empty p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   7. PHOTO CARD
+========================================= */
+
+.photos-page .photo-card {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    background: var(--photos-card);
+    border: 1px solid var(--photos-border);
+    border-radius: 13px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.photos-page .photo-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(37, 139, 255, 0.5);
+}
+
+.photos-page .photo-card-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #20202b;
+}
+
+.photos-page .photo-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.photos-page .photo-card:hover .photo-card-image img {
+    transform: scale(1.06);
+}
+
+.photos-page .photo-card-info {
+    padding: 17px;
+}
+
+.photos-page .photo-card-info h3 {
+    margin: 0 0 8px;
+    color: white;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.photos-page .photo-card-info p {
+    margin: 0;
+    color: var(--photos-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.photos-page .photo-card-footer {
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+
+/* =========================================
+   8. ACCESS LABELS
+========================================= */
+
+.photos-page .photo-access-label {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    z-index: 2;
+    padding: 7px 11px;
+    color: white;
+    background: rgba(10, 10, 16, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.photos-page .photo-access-label.free {
+    color: #38e99b;
+}
+
+.photos-page .photo-access-label.paid {
+    color: #d0a3ff;
+}
+
+.photos-page .photo-price {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+
+/* =========================================
+   9. PHOTO ACTION BUTTONS
+========================================= */
+
+.photos-page .photo-view-button,
+.photos-page .photo-unlock-button {
+    padding: 10px 14px;
+    color: white;
+    background: linear-gradient(
+        110deg,
+        var(--photos-blue),
+        var(--photos-purple)
+    );
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 800;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.photos-page .photo-view-button:hover,
+.photos-page .photo-unlock-button:hover {
+    opacity: 0.88;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   10. LOCKED PHOTO
+========================================= */
+
+.photos-page .photo-card.locked .photo-card-image img {
+    filter: blur(9px) brightness(0.55);
+    transform: scale(1.05);
+}
+
+.photos-page .photo-lock-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px;
+    text-align: center;
+    background: rgba(5, 5, 12, 0.25);
+}
+
+.photos-page .photo-lock-icon {
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: rgba(135, 76, 255, 0.85);
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+.photos-page .photo-lock-overlay strong {
+    color: white;
+    font-size: 15px;
+}
+
+.photos-page .photo-lock-overlay span {
+    color: #dddded;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   11. PREMIUM SECTION
+========================================= */
+
+.photos-page .photos-premium-section {
+    width: min(1200px, 92%);
+    margin: 0 auto 90px;
+    padding: 65px 25px;
+    text-align: center;
+    background:
+        radial-gradient(
+            circle at 20% 50%,
+            rgba(37, 139, 255, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #171526,
+            #10101a
+        );
+    border: 1px solid rgba(135, 76, 255, 0.2);
+    border-radius: 17px;
+}
+
+.photos-page .photos-premium-content {
+    max-width: 650px;
+    margin: auto;
+}
+
+.photos-page .photos-premium-content > span {
+    color: #b99aff;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.photos-page .photos-premium-content h2 {
+    margin: 17px 0;
+    color: white;
+    font-size: clamp(25px, 4vw, 37px);
+}
+
+.photos-page .photos-premium-content p {
+    color: var(--photos-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.photos-page .photos-premium-content a {
+    display: inline-flex;
+    margin-top: 20px;
+    padding: 14px 23px;
+    color: white;
+    background: linear-gradient(
+        110deg,
+        var(--photos-blue),
+        var(--photos-purple)
+    );
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 800;
+    transition: 0.25s ease;
+}
+
+.photos-page .photos-premium-content a:hover {
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   12. PHOTO VIEWER
+========================================= */
+
+.photos-page .photo-viewer[hidden] {
+    display: none;
+}
+
+.photos-page .photo-viewer {
+    position: fixed;
+    inset: 0;
+    z-index: 5000;
+    padding: 65px 20px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.96);
+    backdrop-filter: blur(12px);
+}
+
+.photos-page .photo-viewer img {
+    display: block;
+    max-width: min(90vw, 1000px);
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 9px;
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.5);
+}
+
+.photos-page .photo-viewer p {
+    margin: 18px 0 0;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.photos-page .photo-viewer-close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    width: 43px;
+    height: 43px;
+    color: white;
+    background: #22222e;
+    border: 1px solid var(--photos-border);
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 27px;
+    line-height: 1;
+    transition: 0.25s ease;
+}
+
+.photos-page .photo-viewer-close:hover {
+    background: #38384b;
+}
+
+
+/* =========================================
+   13. FOOTER
+========================================= */
+
+.photos-page .photos-footer {
+    min-height: 115px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #08080c;
+    border-top: 1px solid var(--photos-border);
+    text-align: center;
+}
+
+.photos-page .photos-footer p {
+    margin: 0;
+    color: #77778b;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   14. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .photos-page .header-container {
+        gap: 15px;
+    }
+
+    .photos-page .main-navigation {
+        gap: 13px;
+    }
+
+    .photos-page .main-navigation a {
+        font-size: 11px;
+    }
+
+    .photos-page .photos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 17px;
+    }
+
+}
+
+
+/* =========================================
+   15. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .photos-page .header-container {
+        min-height: 65px;
+        width: 94%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 12px 0;
+    }
+
+    .photos-page .logo {
+        font-size: 20px;
+    }
+
+    .photos-page .photos-back-link {
+        padding: 9px 11px;
+        font-size: 10px;
+    }
+
+    .photos-page .main-navigation {
+        width: 100%;
+        padding: 5px 0;
+        display: flex;
+        justify-content: flex-start;
+        gap: 20px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .photos-page .main-navigation::-webkit-scrollbar {
+        display: none;
+    }
+
+    .photos-page .main-navigation a {
+        flex-shrink: 0;
+        font-size: 11px;
+    }
+
+    .photos-page .photos-hero {
+        min-height: 340px;
+        padding: 70px 18px;
+    }
+
+    .photos-page .photos-hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .photos-page .photos-hero p {
+        font-size: 13px;
+    }
+
+    .photos-page .photos-intro {
+        margin-top: 55px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .photos-page .photos-gallery-count {
+        width: 100%;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .photos-page .photos-gallery-section {
+        margin-bottom: 65px;
+    }
+
+    .photos-page .photos-filter-bar {
+        gap: 8px;
+    }
+
+    .photos-page .photo-filter {
+        padding: 10px 12px;
+        font-size: 10px;
+    }
+
+    .photos-page .photos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .photos-page .photo-card-info {
+        padding: 12px;
+    }
+
+    .photos-page .photo-card-info h3 {
+        font-size: 12px;
+    }
+
+    .photos-page .photo-card-info p {
+        font-size: 10px;
+    }
+
+    .photos-page .photo-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .photos-page .photo-view-button,
+    .photos-page .photo-unlock-button {
+        width: 100%;
+        padding: 10px 7px;
+        font-size: 10px;
+    }
+
+    .photos-page .photo-access-label {
+        top: 8px;
+        left: 8px;
+        padding: 6px 8px;
+        font-size: 8px;
+    }
+
+    .photos-page .photo-lock-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 17px;
+    }
+
+    .photos-page .photo-lock-overlay strong {
+        font-size: 12px;
+    }
+
+    .photos-page .photo-lock-overlay span {
+        font-size: 9px;
+    }
+
+    .photos-page .photos-premium-section {
+        margin-bottom: 60px;
+        padding: 45px 18px;
+    }
+
+}
+
+
+/* =========================================
+   16. SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .photos-page .photos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .photos-page .photo-card-info h3 {
+        font-size: 14px;
+    }
+
+    .photos-page .photo-card-footer {
+        flex-direction: row;
+        align-items: center;
+    }
+
+}
+
+
+
+/* =========================================
+   PREMIUM PHOTO PREVIEW BLUR
+========================================= */
+
+.premium-photo .photo-card-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.premium-photo .premium-preview-image {
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    object-fit: cover;
+    filter: blur(9px);
+    transform: scale(1.08);
+    opacity: 0.78;
+}
+
+.premium-photo .photo-lock-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    text-align: center;
+    background: rgba(10, 10, 10, 0.28);
+}
+
+.premium-photo .photo-lock-icon {
+    font-size: 30px;
+}
+
+.premium-photo .photo-lock-overlay strong {
+    color: #fff;
+    font-size: 18px;
+}
+
+.premium-photo .photo-lock-overlay span {
+    color: #fff;
+    font-size: 13px;
+}
+
+
+
+
+

@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Membership Payment | ONLYSMITH</title>
+
+    <meta
+        name="description"
+        content="Activate your ONLYSMITH monthly premium membership."
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/membership-payment.css">
+</head>
+
+<body class="membership-payment-page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                ONLY<span>SMITH</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="photos.html">Photos</a>
+                <a href="videos.html">Videos</a>
+                <a href="membership.html">Membership</a>
+            </nav>
+
+            <a href="membership.html" class="header-button">
+                Back to Membership
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- PAGE HERO -->
+    <section class="membership-payment-hero">
+        <div class="payment-hero-content">
+
+            <span class="payment-label">
+                ONLYSMITH PREMIUM
+            </span>
+
+            <h1>Complete Your Membership</h1>
+
+            <p>
+                Verify your email, create your Bitcoin invoice
+                and submit your payment transaction details.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- PAYMENT SECTION -->
+    <main class="membership-payment-section">
+
+        <div class="membership-payment-container">
+
+            <!-- MEMBERSHIP SUMMARY -->
+            <aside class="membership-summary">
+
+                <div class="summary-top">
+
+                    <span class="summary-label">
+                        YOUR SELECTED PLAN
+                    </span>
+
+                    <h2>Monthly Membership</h2>
+
+                    <p>
+                        Enjoy exclusive access to all premium
+                        photos and videos.
+                    </p>
+
+                </div>
+
+                <div class="summary-price">
+
+                    <span class="price-amount" id="membership-price">
+                        $35.00
+                    </span>
+
+                    <span class="price-period">
+                        / 30 days
+                    </span>
+
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <ul class="membership-benefits">
+
+                    <li>
+                        <span>✓</span>
+                        All premium photos
+                    </li>
+
+                    <li>
+                        <span>✓</span>
+                        All premium videos
+                    </li>
+
+                    <li>
+                        <span>✓</span>
+                        Access for 30 days
+                    </li>
+
+                    <li>
+                        <span>✓</span>
+                        No per-item unlock codes
+                    </li>
+
+                    <li>
+                        <span>✓</span>
+                        Access ends automatically
+                    </li>
+
+                </ul>
+
+                <div class="summary-note">
+                    <strong>Important:</strong>
+                    Your 30-day membership starts after your
+                    payment has been verified and approved.
+                </div>
+
+            </aside>
+
+
+            <!-- PAYMENT CARD -->
+            <section class="membership-payment-card">
+
+                <div class="payment-card-heading">
+
+                    <span class="step-label">
+                        PAYMENT INFORMATION
+                    </span>
+
+                    <h2>Complete Your Payment</h2>
+
+                    <p>
+                        Follow the steps below to create and submit
+                        your Bitcoin membership payment.
+                    </p>
+
+                </div>
+
+
+                <!-- STEP 1: EMAIL VERIFICATION -->
+                <section class="bitcoin-instructions">
+
+                    <div class="bitcoin-heading">
+
+                        <span class="bitcoin-icon">✉</span>
+
+                        <div>
+                            <h3>Step 1 — Verify Your Email</h3>
+                            <p>
+                                Enter your email address to receive
+                                a six-digit verification code.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="customer-email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="customer-email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            maxlength="254"
+                            required
+                        >
+
+                        <small>
+                            Your membership will be associated
+                            with this email address.
+                        </small>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="email-otp">
+                            Six-Digit Verification Code
+                        </label>
+
+                        <input
+                            type="text"
+                            id="email-otp"
+                            inputmode="numeric"
+                            autocomplete="one-time-code"
+                            maxlength="6"
+                            placeholder="Enter your 6-digit code"
+                            disabled
+                        >
+
+                    </div>
+
+                    <div class="otp-button-row">
+
+                        <button
+                            type="button"
+                            id="request-otp-button"
+                            class="copy-wallet-button"
+                        >
+                            Send Verification Code
+                        </button>
+
+                        <button
+                            type="button"
+                            id="verify-otp-button"
+                            class="copy-wallet-button"
+                            disabled
+                        >
+                            Verify Email
+                        </button>
+
+                    </div>
+
+                    <p
+                        id="otp-status"
+                        class="membership-payment-message"
+                        role="status"
+                        aria-live="polite"
+                        style="display:none;"
+                    ></p>
+
+                </section>
+
+
+                <!-- STEP 2: CREATE INVOICE -->
+                <section
+                    id="invoice-creation-section"
+                    class="bitcoin-instructions"
+                    style="display:none;"
+                >
+
+                    <div class="bitcoin-heading">
+
+                        <span class="bitcoin-icon">₿</span>
+
+                        <div>
+                            <h3>Step 2 — Create Bitcoin Invoice</h3>
+
+                            <p>
+                                Generate your personal invoice using
+                                the current BTC/USD exchange rate.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <p>
+                        Your invoice will contain the exact Bitcoin
+                        amount required for your $35 membership.
+                    </p>
+
+                    <button
+                        type="button"
+                        id="create-invoice-button"
+                        class="submit-membership-button"
+                    >
+                        Create My Bitcoin Invoice
+                    </button>
+
+                    <p
+                        id="invoice-status"
+                        class="membership-payment-message"
+                        role="status"
+                        aria-live="polite"
+                        style="display:none;"
+                    ></p>
+
+                </section>
+
+
+                <!-- STEP 3: INVOICE DETAILS -->
+                <section
+                    id="invoice-details-section"
+                    class="bitcoin-instructions"
+                    style="display:none;"
+                >
+
+                    <div class="bitcoin-heading">
+
+                        <span class="bitcoin-icon">₿</span>
+
+                        <div>
+                            <h3>Step 3 — Pay Your Invoice</h3>
+
+                            <p>
+                                Send the exact BTC amount displayed below.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="invoice-usd">
+                            Invoice Value
+                        </label>
+
+                        <input
+                            type="text"
+                            id="invoice-usd"
+                            readonly
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="invoice-btc">
+                            Exact Bitcoin Amount
+                        </label>
+
+                        <div class="wallet-copy-row">
+
+                            <input
+                                type="text"
+                                id="invoice-btc"
+                                readonly
+                            >
+
+                            <button
+                                type="button"
+                                id="copy-btc-amount"
+                                class="copy-wallet-button"
+                            >
+                                Copy
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="btc-wallet">
+                            Bitcoin Receiving Address
+                        </label>
+
+                        <div class="wallet-copy-row">
+
+                            <input
+                                type="text"
+                                id="btc-wallet"
+                                readonly
+                            >
+
+                            <button
+                                type="button"
+                                id="copy-wallet"
+                                class="copy-wallet-button"
+                            >
+                                Copy
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="invoice-rate">
+                            Saved BTC/USD Exchange Rate
+                        </label>
+
+                        <input
+                            type="text"
+                            id="invoice-rate"
+                            readonly
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="invoice-expiry">
+                            Invoice Expiration
+                        </label>
+
+                        <input
+                            type="text"
+                            id="invoice-expiry"
+                            readonly
+                        >
+
+                    </div>
+
+                    <p class="wallet-warning">
+                        Only send Bitcoin (BTC) to this address.
+                        Send the exact invoice amount. Do not send
+                        other cryptocurrencies.
+                    </p>
+
+                    <p
+                        id="invoice-countdown"
+                        class="membership-payment-message"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                </section>
+
+
+                <!-- STEP 4: SUBMIT TRANSACTION -->
+                <section
+                    id="transaction-section"
+                    class="bitcoin-instructions"
+                    style="display:none;"
+                >
+
+                    <div class="bitcoin-heading">
+
+                        <span class="bitcoin-icon">✓</span>
+
+                        <div>
+                            <h3>Step 4 — Submit Your Transaction</h3>
+
+                            <p>
+                                After sending your Bitcoin, enter
+                                the transaction ID below.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <form id="membership-payment-form">
+
+                        <div class="form-group">
+
+                            <label for="payment-txid">
+                                Bitcoin Transaction ID (TXID)
+                            </label>
+
+                            <textarea
+                                id="payment-txid"
+                                name="txid"
+                                rows="4"
+                                maxlength="64"
+                                placeholder="Paste your 64-character Bitcoin TXID here"
+                                required
+                                pattern="[a-fA-F0-9]{64}"
+                            ></textarea>
+
+                            <small>
+                                You can find your TXID in your Bitcoin
+                                wallet's transaction history.
+                            </small>
+
+                        </div>
+
+                        <div class="payment-confirmation">
+
+                            <label class="confirmation-label">
+
+                                <input
+                                    type="checkbox"
+                                    id="payment-confirmation"
+                                    required
+                                >
+
+                                <span>
+                                    I confirm that I have sent the exact
+                                    Bitcoin amount to the invoice address.
+                                </span>
+
+                            </label>
+
+                        </div>
+
+                        <button
+                            type="submit"
+                            id="submit-membership-payment"
+                            class="submit-membership-button"
+                        >
+                            Submit Payment Details
+                        </button>
+
+                    </form>
+
+                </section>
+
+
+                <!-- GENERAL MESSAGE -->
+                <div
+                    id="membership-payment-message"
+                    class="membership-payment-message"
+                    role="status"
+                    aria-live="polite"
+                    style="display:none;"
+                ></div>
+
+
+                <!-- VERIFICATION NOTICE -->
+                <div class="verification-notice">
+
+                    <h3>Payment Verification</h3>
+
+                    <p>
+                        Submitting your TXID does not activate
+                        your membership immediately.
+                    </p>
+
+                    <p>
+                        The ONLYSMITH Worker independently checks
+                        the Bitcoin transaction, receiving address,
+                        payment amount and confirmation count.
+                    </p>
+
+                    <p>
+                        Your membership is activated only after
+                        successful payment verification and admin approval.
+                    </p>
+
+                </div>
+
+
+                <!-- ALTERNATIVE PAYMENT -->
+                <div class="alternative-payment">
+
+                    <h3>Need Another Payment Option?</h3>
+
+                    <p>
+                        If you do not have Bitcoin, contact ONLYSMITH
+                        directly to discuss available alternatives.
+                    </p>
+
+                    <a
+                        href="https://wa.me/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="alternative-payment-link"
+                    >
+                        Contact Support
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <p>
+            &copy; <span id="membership-payment-year"></span>
+            ONLYSMITH. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script>
+        document.getElementById("membership-payment-year").textContent =
+            new Date().getFullYear();
+    </script>
+
+    <script src="js/membership-payment.js"></script>
+
+</body>
+</html>
+

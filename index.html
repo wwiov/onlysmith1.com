@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ONLYSMITH | Official Creator Profile</title>
+
+    <meta name="description"
+          content="Welcome to ONLYSMITH's official creator platform. Discover photos, videos, private chat, live streams and booking sessions.">
+
+    <meta name="theme-color" content="#0b0b0b">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<!-- AGE VERIFICATION -->
+
+<div class="age-overlay" id="age-overlay">
+    <div class="age-box">
+        <h2>Welcome to ONLYSMITH</h2>
+
+        <p>
+            This platform is intended for adults aged 18 and above.
+            Please confirm your age before continuing.
+        </p>
+
+        <button id="age-confirm">I AM 18 OR OLDER</button>
+        <button id="age-exit">EXIT</button>
+
+        <small>
+            By continuing, you agree to our Terms and Privacy Policy.
+        </small>
+    </div>
+</div>
+
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="logo">
+        <span>ONLY</span>SMITH
+    </div>
+
+    <nav class="desktop-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="photos.html">Photos</a>
+        <a href="videos.html">Videos</a>
+        <a href="live.html">Live</a>
+        <a href="chat.html">Chat</a>
+        <a href="subscription.html">Membership</a>
+        <a href="membership-login.html">Member Login</a>
+    </nav>
+
+    <div class="header-actions">
+
+        <a href="unlock.html" class="unlock-btn">
+            Unlock Content
+        </a>
+
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu">
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- MOBILE NAVIGATION -->
+
+<nav class="mobile-nav" id="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="photos.html">Photos</a>
+    <a href="videos.html">Videos</a>
+    <a href="live.html">Live Stream</a>
+    <a href="chat.html">Chat With ONLYSMITH</a>
+    <a href="subscription.html">Membership</a>
+    <a href="membership-login.html">Member Login</a>
+    <a href="unlock.html">Unlock Content</a>
+</nav>
+
+
+<!-- MAIN PROFILE -->
+
+<main>
+
+    <!-- COVER IMAGE -->
+
+    <section class="cover-section">
+
+        <div class="cover-image">
+            <img src="image/assets/images/cover.jpg"
+                 alt="ONLYSMITH cover image">
+        </div>
+
+        <div class="profile-avatar">
+            <img src="image/profile.jpg"
+                 alt="ONLYSMITH profile picture">
+        </div>
+
+    </section>
+
+
+    <!-- PROFILE INFORMATION -->
+
+    <section class="profile-section">
+
+        <div class="profile-heading">
+
+            <div class="profile-name">
+                <h1>
+                    ONLYSMITH
+                    <span class="verified">✓</span>
+                </h1>
+
+                <p>@ONLYSMITH</p>
+            </div>
+
+            <div class="profile-actions">
+
+                <button class="follow-btn" id="follow-btn">
+                    ♡ Follow
+                </button>
+
+                <!-- <button id="like-btn" type="button">
+                 ♡ Like
+                </button> -->
+
+                <button class="share-btn" id="share-btn">
+                    ↗ Share
+                </button>
+
+                <button id="like-btn" type="button">
+                 ♡ Like
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROFILE STATISTICS -->
+
+        <div class="profile-stats">
+
+            <div>
+                <strong id="likes-count">0</strong>
+                <span>Likes</span>
+            </div>
+
+            <div>
+                <strong id="followers-count">0</strong>
+                <span>Followers</span>
+            </div>
+
+            <div>
+                <strong id="photos-count">0</strong>
+                <span>Photos</span>
+            </div>
+
+            <div>
+                <strong id="videos-count">0</strong>
+                <span>Videos</span>
+            </div>
+
+            <div>
+                <strong id="profile-views">0</strong>
+                <span>Views</span>
+            </div>
+
+        </div>
+
+
+        <!-- BIOGRAPHY -->
+
+        <div class="bio-section">
+
+            <h2>About ONLYSMITH</h2>
+
+            <p id="creator-bio">
+                Welcome to my official page ❤️
+
+                I'm happy you found your way here.
+                Explore my photos, videos and live streams.
+
+                Subscribe to enjoy exclusive content
+                and join my community.
+            </p>
+
+            <button class="read-more" id="read-more">
+                Show more
+            </button>
+
+        </div>
+
+
+        <!-- CREATOR STATUS -->
+
+        <div class="creator-status">
+            <span class="online-dot"></span>
+            <span>Creator profile</span>
+        </div>
+
+    </section>
+
+
+    <!-- CHAT WITH ONLYSMITH -->
+
+    <section class="content-section chat-promo-section">
+
+        <div class="chat-promo-card">
+
+            <div class="chat-promo-icon">
+                <span>💬</span>
+            </div>
+
+            <div class="chat-promo-content">
+
+                <span class="chat-promo-label">
+                    PRIVATE MESSAGING
+                </span>
+
+                <h2>Chat With ONLYSMITH</h2>
+
+                <p>
+                    Have a question or want to make an enquiry?
+                    Start a private conversation with ONLYSMITH.
+                </p>
+
+                <a href="chat.html" class="primary-btn">
+                    Start Chatting →
+                </a>
+
+            </div>
+
+            <div class="chat-promo-decoration">
+                💬
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOK A SESSION -->
+
+    <section class="content-section booking-promo-section">
+
+        <div class="booking-promo-card">
+
+            <div class="booking-promo-icon">
+                <span>📅</span>
+            </div>
+
+            <div class="booking-promo-content">
+
+                <span class="booking-promo-label">
+                    SESSION REQUESTS
+                </span>
+
+                <h2>Book a Session</h2>
+
+                <p>
+                    Interested in booking a private session?
+                    Contact ONLYSMITH directly through the private
+                    chat and submit your preferred date and time.
+                </p>
+
+                <a href="chat.html" class="primary-btn">
+                    Book Through Chat →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LIVE STREAM PREVIEW -->
+
+    <section class="content-section">
+
+        <div class="section-heading">
+
+            <div>
+                <h2>Live Stream</h2>
+                <p>Join ONLYSMITH's live room.</p>
+            </div>
+
+            <span class="live-label">LIVE</span>
+
+        </div>
+
+        <div class="live-card">
+
+            <img src="assets/images/live-cover.jpg"
+                 alt="Live stream preview">
+
+            <div class="live-card-content">
+
+                <h3>ONLYSMITH Live Room</h3>
+
+                <p>
+                    Join the community and interact in real time.
+                </p>
+
+                <a href="live.html" class="primary-btn">
+                    Enter Live Room
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHOTO GALLERY -->
+
+    <section class="content-section">
+
+        <div class="section-heading">
+
+            <div>
+                <h2>Latest Photos</h2>
+                <p>Discover ONLYSMITH's photo collection.</p>
+            </div>
+
+            <a href="photos.html">View All →</a>
+
+        </div>
+
+        <div class="gallery-grid" id="home-photo-gallery">
+
+            <p class="gallery-loading">
+                Loading photos...
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- VIDEO GALLERY -->
+
+    <section class="content-section">
+
+        <div class="section-heading">
+
+            <div>
+                <h2>Latest Videos</h2>
+                <p>Watch the latest video collection.</p>
+            </div>
+
+            <a href="videos.html">View All →</a>
+
+        </div>
+
+        <div class="gallery-grid" id="home-video-gallery">
+
+            <p class="gallery-loading">
+                Loading videos...
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEMBERSHIP -->
+
+    <section class="membership-section">
+
+        <h2>Become a Member</h2>
+
+        <p>
+            Get access to exclusive photos, videos
+            and premium creator content.
+        </p>
+
+        <a href="subscription.html" class="primary-btn">
+    Explore Membership
+</a>
+
+<a href="membership-login.html" class="primary-btn">
+    Member Login
+</a>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="logo">
+        <span>ONLY</span>SMITH
+    </div>
+
+    <p>Official Creator Platform</p>
+
+    <div class="footer-links">
+
+        <a href="about.html">About</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="chat.html">Contact</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 ONLYSMITH. All rights reserved.
+    </p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script type="module" src="js/app.js"></script>
+
+</body>
+</html>
+
+
+
+

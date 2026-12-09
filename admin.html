@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ONLYSMITH | Admin Dashboard</title>
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/admin-chat.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<div class="admin-layout">
+
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>ONLY<span>SMITH</span></h2>
+            <p>CREATOR ADMIN</p>
+        </div>
+
+        <div class="admin-profile">
+
+            <div class="admin-avatar">O</div>
+
+            <div>
+                <h4>Administrator</h4>
+                <span>Owner Account</span>
+            </div>
+
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-heading">MAIN MENU</p>
+
+            <a href="#overview" class="nav-link active">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="#photos" class="nav-link">
+                <span>▧</span> Photos
+            </a>
+
+            <a href="#videos" class="nav-link">
+                <span>▷</span> Videos
+            </a>
+
+            <a href="#livestream" class="nav-link">
+                <span>◉</span> Live Streaming
+            </a>
+
+            <p class="nav-heading">MANAGEMENT</p>
+
+            <a href="#chat-bookings" class="nav-link">
+                <span>💬</span> Chat & Bookings
+            </a>
+
+            <a href="#comments" class="nav-link">
+                <span>▤</span> Comments
+            </a>
+
+            <a href="#subscribers" class="nav-link">
+                <span>♙</span> Subscribers
+            </a>
+
+            <a href="#payments" class="nav-link">
+                <span>＄</span> Payments
+            </a>
+
+            <p class="nav-heading">ACCOUNT</p>
+
+            <a href="#settings" class="nav-link">
+                <span>⚙</span> Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <button type="button"
+                    id="logout-btn"
+                    class="logout-btn">
+                ↪ Sign Out
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main class="main-content">
+
+
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <button type="button"
+                        id="menu-toggle"
+                        class="menu-toggle">
+                    ☰
+                </button>
+
+                <div>
+                    <h2>Dashboard</h2>
+                    <p>Welcome back to ONLYSMITH management.</p>
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <span class="admin-status">
+                    <span class="status-dot"></span>
+                    Admin
+                </span>
+
+                <div class="topbar-avatar">O</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- =====================================
+             DASHBOARD OVERVIEW
+        ====================================== -->
+
+        <section class="dashboard-section" id="overview">
+
+            <div class="section-heading">
+
+                <div>
+                    <h1>Dashboard Overview</h1>
+                    <p>Monitor your creator platform at a glance.</p>
+                </div>
+
+                <span class="dashboard-date" id="dashboard-date">
+                    Dashboard
+                </span>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon">▧</div>
+                    <p>Total Photos</p>
+                    <h2 id="total-photos">0</h2>
+                    <span>Uploaded photos</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">▷</div>
+                    <p>Total Videos</p>
+                    <h2 id="total-videos">0</h2>
+                    <span>Uploaded videos</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">♙</div>
+                    <p>Subscribers</p>
+                    <h2 id="total-subscribers">0</h2>
+                    <span>Active subscriptions</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">＄</div>
+                    <p>Total Revenue</p>
+                    <h2 id="total-revenue">$0.00</h2>
+                    <span>Verified payments</span>
+                </div>
+
+            </div>
+
+
+            <!-- QUICK ACTIONS -->
+
+            <div class="content-card quick-actions">
+
+                <div class="card-heading">
+
+                    <div>
+                        <h3>Quick Actions</h3>
+                        <p>Manage your creator content.</p>
+                    </div>
+
+                </div>
+
+                <div class="quick-action-grid">
+
+                    <button type="button"
+                            class="action-button"
+                            data-target="photos">
+                        <span>＋</span>
+                        Upload Photo
+                    </button>
+
+                    <button type="button"
+                            class="action-button"
+                            data-target="videos">
+                        <span>＋</span>
+                        Upload Video
+                    </button>
+
+                    <button type="button"
+                            class="action-button"
+                            data-target="livestream">
+                        <span>◉</span>
+                        Manage Live
+                    </button>
+
+                    <button type="button"
+                            class="action-button"
+                            data-target="chat-bookings">
+                        <span>💬</span>
+                        View Messages
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- RECENT ACTIVITY -->
+
+            <div class="content-card">
+
+                <div class="card-heading">
+
+                    <div>
+                        <h3>Recent Activity</h3>
+                        <p>Latest platform activity.</p>
+                    </div>
+
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Activity</th>
+                                <th>Details</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="recent-activity">
+
+                            <tr>
+                                <td colspan="4">
+                                    No activity available yet.
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CHAT & BOOKING MANAGEMENT
+        ====================================== -->
+
+        <section class="dashboard-section management-section"
+                 id="chat-bookings">
+
+            <div class="section-heading">
+
+                <div>
+                    <h1>Chat & Booking Management</h1>
+                    <p>Manage visitor conversations and session requests.</p>
+                </div>
+
+            </div>
+
+
+            <!-- CHAT STATISTICS -->
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">💬</div>
+
+                    <p>Total Conversations</p>
+
+                    <h2 id="admin-total-conversations">0</h2>
+
+                    <span>Visitor conversations</span>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">✉</div>
+
+                    <p>Unread Messages</p>
+
+                    <h2 id="admin-unread-messages">0</h2>
+
+                    <span>Messages to review</span>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">📅</div>
+
+                    <p>Booking Requests</p>
+
+                    <h2 id="admin-total-bookings">0</h2>
+
+                    <span>Total requests</span>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">⌛</div>
+
+                    <p>Pending Bookings</p>
+
+                    <h2 id="admin-pending-bookings">0</h2>
+
+                    <span>Awaiting your review</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONVERSATION AND MESSAGE LAYOUT -->
+
+            <div class="admin-chat-layout">
+
+
+                <!-- VISITOR CONVERSATIONS -->
+
+                <div class="content-card admin-conversation-panel">
+
+                    <div class="card-heading">
+
+                        <div>
+                            <h3>Visitor Conversations</h3>
+                            <p>Select a visitor to view their messages.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="admin-conversation-search">
+
+                        <input
+                            type="search"
+                            id="admin-chat-search"
+                            placeholder="Search visitors..."
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+                    <div id="admin-conversation-list"
+                         class="admin-conversation-list">
+
+                        <div class="admin-chat-empty">
+                            <span>💬</span>
+                            <p>Loading conversations...</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MESSAGE PANEL -->
+
+                <div class="content-card admin-message-panel">
+
+                    <div class="admin-message-header">
+
+                        <div>
+
+                            <h3 id="admin-selected-visitor">
+                                Select a conversation
+                            </h3>
+
+                            <p id="admin-selected-status">
+                                Visitor messages will appear here.
+                            </p>
+
+                        </div>
+
+                        <span class="admin-chat-badge">
+                            PRIVATE CHAT
+                        </span>
+
+                    </div>
+
+
+                    <!-- MESSAGE DISPLAY -->
+
+                    <div id="admin-chat-messages"
+                         class="admin-chat-messages">
+
+                        <div class="admin-chat-empty">
+                            <span>✉</span>
+                            <p>Select a visitor to read messages.</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- ADMIN REPLY FORM -->
+
+                    <form id="admin-reply-form"
+                          class="admin-reply-form">
+
+                        <input
+                            type="text"
+                            id="admin-reply-input"
+                            placeholder="Write a reply..."
+                            maxlength="2000"
+                            autocomplete="off"
+                            required
+                            disabled
+                        >
+
+                        <button
+                            type="submit"
+                            id="admin-reply-button"
+                            disabled
+                        >
+                            Send Reply ➤
+                        </button>
+
+                    </form>
+
+                    <p id="admin-reply-status"
+                       class="admin-chat-status"
+                       aria-live="polite"></p>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 BOOKING REQUESTS
+            ====================================== -->
+
+            <div class="content-card admin-bookings-panel">
+
+                <div class="card-heading">
+
+                    <div>
+                        <h3>Session Booking Requests</h3>
+                        <p>
+                            Review and manage visitor booking requests.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th>Customer</th>
+                                <th>Email</th>
+                                <th>Requested Session</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="admin-bookings-list">
+
+                            <tr>
+                                <td colspan="7">
+                                    Loading booking requests...
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p id="admin-booking-status"
+                   class="admin-chat-status"
+                   aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PHOTO MANAGEMENT
+        ====================================== -->
+
+        <section class="dashboard-section management-section"
+                 id="photos">
+
+            <div class="section-heading">
+
+                <div>
+                    <h1>Photo Management</h1>
+                    <p>Upload, organize and manage your creator photos.</p>
+                </div>
+
+            </div>
+
+
+            <!-- PHOTO UPLOAD -->
+
+            <div class="content-card">
+
+                <div class="card-heading">
+
+                    <div>
+                        <h3>Upload New Photo</h3>
+                        <p>Add a photo to your ONLYSMITH gallery.</p>
+                    </div>
+
+                </div>
+
+               
+<form id="photo-upload-form" class="upload-form">
+
+    <!-- ORIGINAL PHOTO -->
+    <div class="form-group">
+
+        <label for="photo-file">
+            Original Photo
+        </label>
+
+        <input
+            type="file"
+            id="photo-file"
+            accept="image/jpeg,image/png,image/webp"
+            required
+        >
+
+        <small>
+            Select the original photo for your collection.
+        </small>
+
+    </div>
+
+
+    <!-- PREMIUM PREVIEW PHOTO -->
+    <div class="form-group">
+
+        <label for="photo-preview-file">
+            Premium Preview Image
+        </label>
+
+        <input
+            type="file"
+            id="photo-preview-file"
+            accept="image/jpeg,image/png,image/webp"
+        >
+
+        <small>
+            For paid photos, select a separate image to display
+            publicly in the gallery. Do not use the original image.
+        </small>
+
+    </div>
+
+
+    <!-- PHOTO TITLE -->
+    <div class="form-group">
+
+        <label for="photo-title">
+            Photo Title
+        </label>
+
+        <input
+            type="text"
+            id="photo-title"
+            placeholder="Enter photo title"
+            maxlength="100"
+            required
+        >
+
+    </div>
+
+
+    <!-- DESCRIPTION -->
+    <div class="form-group">
+
+        <label for="photo-description">
+            Description
+        </label>
+
+        <textarea
+            id="photo-description"
+            placeholder="Write something about this photo..."
+            rows="4"
+            maxlength="1000"
+        ></textarea>
+
+    </div>
+
+
+    <!-- CONTENT ACCESS -->
+    <div class="form-group">
+
+        <label for="photo-access">
+            Content Access
+        </label>
+
+        <select id="photo-access" required>
+
+            <option value="free">
+                Free Content
+            </option>
+
+            <option value="paid">
+                Paid Content
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <!-- PHOTO PRICE -->
+    <div class="form-group">
+
+        <label for="photo-price">
+            Price (USD)
+        </label>
+
+        <input
+            type="number"
+            id="photo-price"
+            placeholder="Enter price"
+            min="0"
+            step="0.01"
+            value="0"
+        >
+
+    </div>
+
+
+    <!-- UPLOAD BUTTON -->
+    <button type="submit" class="primary-btn">
+        Upload Photo
+    </button>
+
+
+    <!-- UPLOAD STATUS -->
+    <p
+        id="photo-upload-status"
+        class="upload-status"
+        role="status"
+        aria-live="polite"
+    ></p>
+
+</form>
+
+
+            </div>
+
+
+            <!-- UPLOADED PHOTOS -->
+
+            <div class="content-card">
+
+                <div class="card-heading">
+
+                    <div>
+                        <h3>Uploaded Photos</h3>
+                        <p>Manage your published photo collection.</p>
+                    </div>
+
+                </div>
+
+                <div id="photo-gallery-admin"
+                     class="admin-media-grid">
+
+                    <p>No photos loaded yet.</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             VIDEO MANAGEMENT
+        ====================================== -->
+
+        <section class="dashboard-section management-section"
+                 id="videos">
+
+            <div class="section-heading">
+
+                <div>
+                    <h1>Video Management</h1>
+                    <p>Upload and manage your creator videos.</p>
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO UPLOAD -->
+
+            <div class="content-card">
+
+                <div class="card-heading">
+
+                    <div>
+                        <h3>Upload New Video</h3>
+                        <p>Add a prerecorded video to ONLYSMITH.</p>
+                    </div>
+
+                </div>
+
+                <form id="video-upload-form" class="upload-form">
+
+                    <div class="upload-dropzone">
+
+                        <input
+                            type="file"
+                            id="video-file"
+                            accept="video/mp4"
+                            required
+                        >
+
+                        <div class="upload-placeholder">
+                            <span>▷</span>
+                            <h3>Select Video</h3>
+                            <p>MP4 video files only</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="video-title">
+                            Video Title
+                        </label>
+
+                        <input
+                            type="text"
+                            id="video-title"
+                            placeholder="Enter video title"
+                            maxlength="100"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="video-description">
+                            Video Description
+                        </label>
+
+                        <textarea
+                            id="video-description"
+                            placeholder="Describe your video..."
+                            rows="4"
+                            maxlength="1000"
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="video-thumbnail">
+                            Video Thumbnail
+                        </label>
+
+                        <input
+                            type="file"
+                            id="video-thumbnail"
+                            accept="image/jpeg,image/png,image/webp"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="video-access">
+                            Content Access
+                        </label>
+
+                        <select id="video-access" required>
+
+                            <option value="free">
+                                Free Video
+                            </option>
+
+                            <option value="paid">
+                                Paid Video
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="video-price">
+                            Price (USD)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="video-price"
+                            placeholder="Enter price"
+                            min="0"
+                            step="0.01"
+                            value="0"
+                        >
+
+                    </div>
+
+
+                    <button type="submit" class="primary-btn">
+                        Upload Video
+                    </button>
+
+                    <p id="video-upload-status"
+                       class="upload-status"
+                       role="status"
+                       aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+
+            <!-- UPLOADED VIDEOS -->
+
+            <div class="content-card">
+
+                <div class="card-heading">
+
+                    <div>
+                        <h3>Uploaded Videos</h3>
+                        <p>Manage your prerecorded videos.</p>
+                    </div>
+
+                </div>
+
+                <div id="video-gallery-admin"
+                     class="admin-media-grid">
+
+                    <p>No videos loaded yet.</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             LIVE STREAMING
+        ====================================== -->
+
+        <section class="dashboard-section management-section"
+                 id="livestream">
+
+            <div class="section-heading">
+
+                <div>
+                    <h1>Live Streaming</h1>
+                    <p>Control your creator broadcasts.</p>
+                </div>
+
+            </div>
+
+            <div class="content-card live-management">
+
+                
+<div class="live-indicator">
+    <span class="status-dot" id="live-status-dot"></span>
+    <span id="live-status-text">Broadcast Status: Offline</span>
+</div>
+
+<h3>Manage Your Live Broadcast</h3>
+
+<p>
+    Select one of your uploaded videos and publish it
+    as your current live broadcast.
+</p>
+
+<div class="live-control-form">
+
+    <div class="form-group">
+    <label for="live-video-upload">
+        Upload Prerecorded Video (Maximum 50.50 MB)
+    </label>
+
+    <input
+        type="file"
+        id="live-video-upload"
+        accept="video/mp4,video/webm,video/ogg"
+    >
+
+    <small id="live-upload-message">
+        Select a video from your computer. Maximum file size: 50.50 MB.
+    </small>
+
+    <button
+        type="button"
+        id="live-upload-btn"
+        class="upload-btn"
+    >
+        Upload Video
+    </button>
+</div>
+
+    <div class="form-group">
+        <label for="live-video-select">
+            Select Broadcast Video
+        </label>
+
+        <select id="live-video-select">
+            <option value="">Loading uploaded videos...</option>
+        </select>
+    </div>
+
+    <div class="live-video-preview" id="live-video-preview">
+        <p>Select a video to preview it here.</p>
+    </div>
+
+    <div class="live-broadcast-info">
+        <p>
+            <strong>Broadcast:</strong>
+            <span id="live-current-title">No active broadcast</span>
+        </p>
+
+        <p>
+            <strong>Status:</strong>
+            <span id="live-current-state">Offline</span>
+        </p>
+    </div>
+
+    <div class="live-control-buttons">
+
+        <button type="button" id="start-live-btn">
+            Go Live
+        </button>
+
+        <button type="button" id="stop-live-btn" disabled>
+            Stop Live
+        </button>
+
+    </div>
+
+    <p id="live-message" aria-live="polite"></p>
+
+</div>
+</div>
+
+
+        </section>
+
+
+        <!-- =====================================
+             COMMENTS
+        ====================================== -->
+
+        <section class="dashboard-section management-section"
+                 id="comments">
+
+            <div class="section-heading">
+
+                <div>
+                    <h1>Comments Management</h1>
+                    <p>Review and moderate visitor comments.</p>
+                </div>
+
+            </div>
+
+            <div class="content-card">
+
+                <div class="empty-state">
+                    <h3>No comments loaded</h3>
+                    <p>
+                        Visitor comments will appear here when connected.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SUBSCRIBERS
+        ====================================== -->
+
+    
+       
+<!-- =========================================
+     MEMBERSHIP MANAGEMENT
+========================================= -->
+
+<section class="dashboard-section management-section"
+         id="subscribers">
+
+    <div class="section-header">
+        <div>
+            <h2>Membership Management</h2>
+            <p>Review payments and manage monthly memberships.</p>
+        </div>
+
+        <button type="button"
+                class="admin-action-button"
+                id="refresh-memberships">
+            Refresh All
+        </button>
+    </div>
+
+
+    <!-- MEMBERSHIP MESSAGE -->
+    <div id="membership-admin-message"
+         class="admin-message"
+         role="status"
+         aria-live="polite"
+         style="display:none;">
+    </div>
+
+    <!-- BITCOIN PAYMENT VERIFICATION GUIDE -->
+<div class="management-card">
+
+    <div class="management-card-header">
+        <div>
+            <h3>Bitcoin Payment Verification</h3>
+            <p>Verify every transaction before activating membership.</p>
+        </div>
+    </div>
+
+    <div style="padding: 18px; line-height: 1.8;">
+
+        <p><strong>ONLYSMITH receiving wallet:</strong></p>
+
+        <code style="overflow-wrap:anywhere;">
+            bc1qhr8skx7t7xsfu76caewcae68af8g396kn2xtyy
+        </code>
+
+        <ul>
+            <li>Check that the transaction ID exists on a Bitcoin blockchain explorer.</li>
+            <li>Confirm that the receiving address is the ONLYSMITH wallet above.</li>
+            <li>Confirm that the BTC amount matches the payment invoice.</li>
+            <li>Check that the transaction has sufficient confirmations.</li>
+            <li>Ensure the transaction has not already been used for another payment.</li>
+        </ul>
+
+        <p>
+            <strong>Membership:</strong> $35 USD for 30 days.
+        </p>
+
+        <p>
+            Never approve a payment based only on a screenshot or a
+            customer-submitted transaction ID.
+        </p>
+
+    </div>
+
+</div>
+
+
+    <!-- =====================================
+         PENDING MEMBERSHIP PAYMENTS
+    ====================================== -->
+
+    <div class="management-card">
+
+        <div class="management-card-header">
+            <div>
+                <h3>Pending Membership Payments</h3>
+                <p>Bitcoin payments waiting for manual verification.</p>
+            </div>
+
+            <button type="button"
+                    class="admin-action-button"
+                    id="refresh-pending-memberships">
+                Refresh Pending
+            </button>
+        </div>
+
+        <div class="table-responsive">
+
+            <table class="admin-table">
+
+                <thead>
+                    <tr>
+                        <th>Customer Email</th>
+                        <th>Plan</th>
+                        <th>Amount</th>
+                        <th>Payment Method</th>
+                        <th>Transaction ID</th>
+                        <th>Date Submitted</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="pending-memberships-list">
+
+                    <tr>
+                        <td colspan="8">
+                            Loading pending payments...
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         ACTIVE MEMBERSHIPS
+    ====================================== -->
+
+    <div class="management-card">
+
+        <div class="management-card-header">
+            <div>
+                <h3>Active Memberships</h3>
+                <p>Customers with an approved monthly membership.</p>
+            </div>
+
+            <button type="button"
+                    class="admin-action-button"
+                    id="refresh-active-memberships">
+                Refresh Active
+            </button>
+        </div>
+
+        <div class="table-responsive">
+
+            <table class="admin-table">
+
+                <thead>
+                    <tr>
+                        <th>Customer Email</th>
+                        <th>Membership ID</th>
+                        <th>Status</th>
+                        <th>Start Date</th>
+                        <th>Expiration Date</th>
+                        <th>Remaining Time</th>
+                    </tr>
+                </thead>
+
+                <tbody id="active-memberships-list">
+
+                    <tr>
+                        <td colspan="6">
+                            Loading active memberships...
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+                     
+
+
+        <!-- =====================================
+             SETTINGS
+        ====================================== -->
+
+        <section class="dashboard-section management-section"
+                 id="settings">
+
+            <div class="section-heading">
+
+                <div>
+                    <h1>Platform Settings</h1>
+                    <p>
+                        Manage your creator profile and platform settings.
+                    </p>
+                </div>
+
+            </div>
+
+           <div class="content-card">
+
+    <h3>Resend Email Test</h3>
+
+    <p>
+        Send a test email to confirm that your Resend email connection is working.
+    </p>
+
+    <div class="form-group">
+        <label for="resend-test-email">Email Address</label>
+
+        <input
+            type="email"
+            id="resend-test-email"
+            value="servicescompany456@gmail.com"
+            autocomplete="email"
+            required
+        >
+    </div>
+
+    <button
+        type="button"
+        id="send-resend-test"
+        class="action-button"
+    >
+        Send Test Email
+    </button>
+
+    <p
+        id="resend-test-message"
+        role="status"
+        aria-live="polite"
+    ></p>
+
+</div>
+
+        </section>
+
+
+        <!-- =====================================
+             FOOTER
+        ====================================== -->
+
+        <footer class="admin-footer">
+
+            <p>
+                © <span id="current-year"></span>
+                ONLYSMITH. Admin Dashboard.
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- =====================================
+     DASHBOARD JAVASCRIPT
+====================================== -->
+
+<script type="module" src="js/admin.js"></script>
+
+<script type="module" src="js/admin-chat.js"></script>
+
+<script type="module" src="js/live.js"></script>
+
+</body>
+</html>
+
+

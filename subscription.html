@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ONLYSMITH | Monthly Membership</title>
+
+    <meta name="description"
+        content="Join ONLYSMITH and enjoy exclusive premium photos and videos.">
+
+    <meta name="theme-color" content="#0b0b0b">
+
+    <link rel="stylesheet" href="css/subscription.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="subscription-header">
+
+    <a href="index.html" class="brand">
+        <span>ONLY</span>SMITH
+    </a>
+
+    <a href="membership-login.html" class="login-link">
+        Member Login
+    </a>
+
+</header>
+
+
+<!-- HERO -->
+
+<main>
+
+    <section class="subscription-hero">
+
+        <span class="eyebrow">EXCLUSIVE MEMBERSHIP</span>
+
+        <h1>Unlock the ONLYSMITH Experience</h1>
+
+        <p>
+            Become a member and enjoy exclusive photos,
+            premium videos and special creator content.
+        </p>
+
+    </section>
+
+
+    <!-- MEMBERSHIP PLAN -->
+
+    <section class="membership-plan">
+
+        <div class="plan-label">
+            MONTHLY MEMBERSHIP
+        </div>
+
+        <h2>ONLYSMITH Premium</h2>
+
+        <div class="plan-price">
+            <span class="currency">$</span>35
+            <span class="period">/ 30 days</span>
+        </div>
+
+        <p class="plan-description">
+            One membership. Thirty days of premium access.
+        </p>
+
+        <div class="plan-divider"></div>
+
+        <ul class="benefits-list">
+
+            <li>
+                <span>✓</span>
+                Access to premium photos
+            </li>
+
+            <li>
+                <span>✓</span>
+                Access to premium videos
+            </li>
+
+            <li>
+                <span>✓</span>
+                Exclusive creator content
+            </li>
+
+            <li>
+                <span>✓</span>
+                30 days of membership access
+            </li>
+
+            <li>
+                <span>✓</span>
+                Secure email login
+            </li>
+
+        </ul>
+
+        <a href="#bitcoin-payment" class="subscribe-button">
+            Subscribe Now →
+        </a>
+
+        <p class="approval-note">
+            Membership activates after payment verification
+            and administrator approval.
+        </p>
+
+    </section>
+
+
+    <!-- BITCOIN PAYMENT -->
+
+    <section class="payment-section" id="bitcoin-payment">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">SECURE PAYMENT</span>
+
+            <h2>Pay with Bitcoin</h2>
+
+            <p>
+                Follow the instructions below to complete
+                your ONLYSMITH membership payment.
+            </p>
+
+        </div>
+
+
+        <!-- PAYMENT INSTRUCTIONS -->
+
+        <div class="payment-instructions">
+
+            <h3>Payment Instructions</h3>
+
+            <div class="instruction-item">
+                <span class="step-number">01</span>
+
+                <div>
+                    <h4>Enter your email</h4>
+                    <p>
+                        Use the Gmail address you will use
+                        to log in to your membership.
+                    </p>
+                </div>
+            </div>
+
+            <div class="instruction-item">
+                <span class="step-number">02</span>
+
+                <div>
+                    <h4>Send Bitcoin</h4>
+                    <p>
+                        Send the equivalent of $35 in BTC
+                        to the official ONLYSMITH wallet
+                        address displayed below.
+                    </p>
+                </div>
+            </div>
+
+            <div class="instruction-item">
+                <span class="step-number">03</span>
+
+                <div>
+                    <h4>Submit your transaction ID</h4>
+                    <p>
+                        After sending Bitcoin, copy your
+                        transaction ID (TXID) and submit
+                        the payment form.
+                    </p>
+                </div>
+            </div>
+
+            <div class="instruction-item">
+                <span class="step-number">04</span>
+
+                <div>
+                    <h4>Wait for approval</h4>
+                    <p>
+                        Our administrator will verify your
+                        transaction before activating your
+                        30-day membership.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- BITCOIN WALLET -->
+
+        <div class="bitcoin-wallet">
+
+            <div class="wallet-heading">
+                <span>₿</span>
+
+                <div>
+                    <h3>ONLYSMITH Bitcoin Wallet</h3>
+                    <p>BTC Network</p>
+                </div>
+            </div>
+
+            <label for="bitcoin-address">
+                Official Bitcoin Wallet Address
+            </label>
+
+            <div class="wallet-address-box">
+
+                <input
+                    type="text"
+                    id="bitcoin-address"
+                    value=""
+                    placeholder="Bitcoin wallet will be configured"
+                    readonly
+                >
+
+                <button type="button" id="copy-wallet-btn">
+                    Copy
+                </button>
+
+            </div>
+
+            <p class="wallet-warning">
+                Only send Bitcoin (BTC) using the Bitcoin
+                network. Sending another cryptocurrency
+                or using another network may result in
+                permanent loss of funds.
+            </p>
+
+        </div>
+
+
+        <!-- PAYMENT FORM -->
+
+        <div class="payment-form-card">
+
+            <div class="form-heading">
+
+                <span class="eyebrow">PAYMENT SUBMISSION</span>
+
+                <h3>Submit Your Payment</h3>
+
+                <p>
+                    Complete the information below after
+                    sending your Bitcoin payment.
+                </p>
+
+            </div>
+
+
+            <form id="membership-payment-form">
+
+                <div class="form-group">
+
+                    <label for="customer-email">
+                        Gmail Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="customer-email"
+                        name="customerEmail"
+                        placeholder="Enter your Gmail address"
+                        autocomplete="email"
+                        required
+                    >
+
+                    <small>
+                        Use the same email address for
+                        membership login.
+                    </small>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="payment-amount">
+                        Payment Amount (USD)
+                    </label>
+
+                    <input
+                        type="text"
+                        id="payment-amount"
+                        value="$35 USD"
+                        readonly
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="btc-amount">
+                        Bitcoin Amount Sent (BTC)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="btc-amount"
+                        name="btcAmount"
+                        placeholder="Example: 0.0005"
+                        min="0.00000001"
+                        step="0.00000001"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="transaction-id">
+                        Bitcoin Transaction ID (TXID)
+                    </label>
+
+                    <textarea
+                        id="transaction-id"
+                        name="transactionId"
+                        placeholder="Paste your complete Bitcoin transaction ID"
+                        rows="4"
+                        minlength="64"
+                        maxlength="128"
+                        required
+                    ></textarea>
+
+                    <small>
+                        Enter the transaction ID from your
+                        Bitcoin wallet. Do not enter your
+                        wallet password or private key.
+                    </small>
+
+                </div>
+
+
+                <div class="payment-confirmation">
+
+                    <input
+                        type="checkbox"
+                        id="payment-confirm"
+                        required
+                    >
+
+                    <label for="payment-confirm">
+                        I confirm that I have sent the Bitcoin
+                        payment and that the information
+                        provided is accurate.
+                    </label>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    id="submit-payment-btn"
+                    class="submit-payment-button"
+                >
+                    Submit Payment for Verification
+                </button>
+
+                <div
+                    id="payment-message"
+                    class="payment-message"
+                    role="status"
+                    aria-live="polite"
+                ></div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEMBERSHIP LOGIN -->
+
+    <section class="already-member">
+
+        <h2>Already a Member?</h2>
+
+        <p>
+            If your membership has already been approved,
+            sign in using your verified email address.
+        </p>
+
+        <a href="membership-login.html">
+            Go to Membership Login →
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="subscription-footer">
+
+    <a href="index.html" class="brand">
+        <span>ONLY</span>SMITH
+    </a>
+
+    <p>
+        © 2026 ONLYSMITH. All rights reserved.
+    </p>
+
+    <a href="membership-login.html">
+        Member Login
+    </a>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script type="module" src="js/subscription.js"></script>
+
+</body>
+</html>
+

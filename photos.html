@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Photos | ONLYSMITH</title>
+
+    <meta
+        name="description"
+        content="Explore the ONLYSMITH photo gallery. Discover free photos and premium photography previews."
+    >
+
+    <meta name="theme-color" content="#111111">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/photos.css">
+
+    <script type="module" src="js/photos.js"></script>
+</head>
+
+<body class="photos-page">
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                ONLY<span>SMITH</span>
+            </a>
+
+            <nav class="main-navigation" aria-label="Main navigation">
+
+                <a href="index.html">Home</a>
+
+                <a href="photos.html" class="active" aria-current="page">
+                    Photos
+                </a>
+
+                <a href="videos.html">Videos</a>
+                <a href="live.html">Live</a>
+                <a href="chat.html">Chat</a>
+                <a href="membership.html">Membership</a>
+
+            </nav>
+
+            <a href="index.html" class="photos-back-link">
+                ← Back Home
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- PAGE HERO -->
+
+    <section class="photos-hero">
+
+        <div class="photos-hero-content">
+
+            <span class="photos-eyebrow">
+                ONLYSMITH COLLECTION
+            </span>
+
+            <h1>
+                Explore My <span>Photos</span>
+            </h1>
+
+            <p>
+                Discover my latest photography collection.
+                Enjoy free previews or unlock premium content.
+            </p>
+
+            <a href="#photo-gallery" class="photos-hero-button">
+                Explore Gallery ↓
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY INTRODUCTION -->
+
+    <section class="photos-intro">
+
+        <div>
+
+            <span class="section-eyebrow">
+                THE COLLECTION
+            </span>
+
+            <h2>My Photo Gallery</h2>
+
+            <p>
+                A collection of selected photos, available
+                for free viewing and premium access.
+            </p>
+
+        </div>
+
+        <div class="photos-gallery-count">
+
+            <strong id="photo-count">0</strong>
+
+            <span>Photos Available</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHARED CREATOR ENGAGEMENT -->
+
+    <section class="profile-section photos-engagement">
+
+        <div class="profile-heading">
+
+            <div class="profile-name">
+                <h2>ONLYSMITH</h2>
+                <p>@ONLYSMITH</p>
+            </div>
+
+            <div class="profile-actions">
+
+                <button
+                    class="follow-btn"
+                    id="follow-btn"
+                    type="button"
+                    aria-pressed="false"
+                >
+                    ♡ Follow
+                </button>
+
+                <button
+                    id="like-btn"
+                    type="button"
+                    aria-pressed="false"
+                >
+                    ♡ Like
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="profile-stats">
+
+            <div>
+                <strong id="likes-count">0</strong>
+                <span>Likes</span>
+            </div>
+
+            <div>
+                <strong id="followers-count">0</strong>
+                <span>Followers</span>
+            </div>
+
+            <div>
+                <strong id="profile-views">0</strong>
+                <span>Views</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHOTO GALLERY -->
+
+    <section
+        class="photos-gallery-section"
+        id="photo-gallery"
+    >
+
+        <div
+            class="photos-filter-bar"
+            role="group"
+            aria-label="Filter photos"
+        >
+
+            <button
+                type="button"
+                class="photo-filter active"
+                data-filter="all"
+                aria-pressed="true"
+            >
+                All Photos
+            </button>
+
+            <button
+                type="button"
+                class="photo-filter"
+                data-filter="free"
+                aria-pressed="false"
+            >
+                Free Photos
+            </button>
+
+            <button
+                type="button"
+                class="photo-filter"
+                data-filter="paid"
+                aria-pressed="false"
+            >
+                Premium Photos
+            </button>
+
+        </div>
+
+
+        <div
+            class="photos-grid"
+            id="photos-grid"
+            aria-live="polite"
+            aria-label="ONLYSMITH photo gallery"
+        >
+
+            <div class="photos-loading">
+                Loading ONLYSMITH photos...
+            </div>
+
+        </div>
+
+
+        <div
+            class="photos-empty"
+            id="photos-empty"
+            hidden
+        >
+
+            <h3>No Photos Available Yet</h3>
+
+            <p>
+                New photos will appear here when they are published.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PREMIUM MEMBERSHIP PROMOTION -->
+
+    <section class="photos-premium-section">
+
+        <div class="photos-premium-content">
+
+            <span>ONLYSMITH PREMIUM</span>
+
+            <h2>
+                Unlock More Exclusive Content
+            </h2>
+
+            <p>
+                Get access to premium photo collections
+                and additional creator content.
+            </p>
+
+            <a href="membership.html">
+                Explore Membership →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHOTO VIEWER -->
+
+    <div
+        class="photo-viewer"
+        id="photo-viewer"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Photo viewer"
+        hidden
+    >
+
+        <button
+            type="button"
+            class="photo-viewer-close"
+            id="photo-viewer-close"
+            aria-label="Close photo viewer"
+        >
+            ×
+        </button>
+
+        <img
+            src=""
+            alt="ONLYSMITH photo"
+            id="photo-viewer-image"
+        >
+
+        <p id="photo-viewer-title"></p>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="photos-footer">
+
+        <a href="index.html" class="logo">
+            ONLY<span>SMITH</span>
+        </a>
+
+        <p>
+            © <span id="photos-year"></span>
+            ONLYSMITH. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
+

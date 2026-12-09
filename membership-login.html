@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Membership Login | ONLYSMITH</title>
+
+    <link rel="stylesheet" href="css/membership-login.css">
+</head>
+
+<body>
+
+    <main class="membership-container">
+
+        <a href="index.html" class="brand">ONLYSMITH</a>
+
+        <section class="membership-card">
+
+            <div class="membership-icon">🔐</div>
+
+            <h1>Membership Login</h1>
+
+            <p class="subtitle">
+                Enter the Gmail address you used to purchase
+                your ONLYSMITH membership.
+            </p>
+
+            <form id="membership-login-form">
+
+                <label for="member-email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="member-email"
+                    placeholder="Enter your Gmail address"
+                    autocomplete="email"
+                    required
+                >
+
+                <button type="submit" id="send-link-btn">
+                    Send Login Link
+                </button>
+
+            </form>
+
+            <div id="login-message" class="message" role="status"></div>
+
+            <div class="membership-note">
+                <span>✓</span>
+                Secure email verification
+            </div>
+
+            <a href="index.html" class="back-link">
+                ← Back to ONLYSMITH
+            </a>
+
+        </section>
+
+        <footer>
+            &copy; 2026 ONLYSMITH. All rights reserved.
+        </footer>
+
+    </main>
+
+    <script type="module" src="js/membership-login.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Videos | ONLYSMITH</title>
+    <meta name="description" content="Explore the ONLYSMITH video gallery. Watch free videos and discover exclusive premium content.">
+    <meta name="theme-color" content="#09090d">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/videos.css">
+
+    <script type="module" src="js/videos.js"></script>
+</head>
+
+<body class="videos-page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">ONLY<span>SMITH</span></a>
+
+            <nav class="main-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="photos.html">Photos</a>
+                <a href="videos.html" class="active" aria-current="page">Videos</a>
+                <a href="live.html">Live</a>
+                <a href="chat.html">Chat</a>
+                <a href="membership.html">Membership</a>
+            </nav>
+
+            <a href="index.html" class="videos-back-link">← Back Home</a>
+        </div>
+    </header>
+
+    <!-- VIDEO HERO -->
+    <section class="videos-hero">
+        <div class="videos-hero-content">
+            <span class="videos-eyebrow">ONLYSMITH VIDEO COLLECTION</span>
+
+            <h1>Explore My <span>Videos</span></h1>
+
+            <p>
+                Discover my latest video collection.
+                Watch selected free videos or unlock exclusive
+                premium content.
+            </p>
+
+            <a href="#video-gallery" class="videos-hero-button">
+                Explore Videos ↓
+            </a>
+        </div>
+    </section>
+
+    <!-- VIDEO GALLERY INTRODUCTION -->
+    <section class="videos-intro">
+        <div>
+            <span class="section-eyebrow">THE VIDEO COLLECTION</span>
+            <h2>My Video Gallery</h2>
+
+            <p>
+                Explore my video collection, featuring free
+                videos and exclusive premium content.
+            </p>
+        </div>
+
+        <div class="videos-gallery-count">
+            <strong id="video-count">0</strong>
+            <span>Videos Available</span>
+        </div>
+    </section>
+
+    <!-- CREATOR ENGAGEMENT -->
+    <section class="profile-section photos-engagement-section">
+        <div class="profile-heading">
+            <span class="section-eyebrow">SUPPORT ONLYSMITH</span>
+            <h2>Stay Connected</h2>
+            <p>Like the profile and follow to show your support.</p>
+        </div>
+
+        <div class="profile-actions">
+            <button
+                type="button"
+                id="follow-btn"
+                class="follow-btn"
+                aria-pressed="false"
+            >
+                ♡ Follow
+            </button>
+
+            <button
+                type="button"
+                id="like-btn"
+                class="follow-btn"
+                aria-pressed="false"
+            >
+                ♡ Like
+            </button>
+        </div>
+
+        <div class="profile-stats" aria-live="polite">
+            <div>
+                <strong id="likes-count">0</strong>
+                <span>Likes</span>
+            </div>
+
+            <div>
+                <strong id="followers-count">0</strong>
+                <span>Followers</span>
+            </div>
+
+            <div>
+                <strong id="profile-views">0</strong>
+                <span>Views</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO GALLERY -->
+    <section class="videos-gallery-section" id="video-gallery">
+
+        <div
+            class="videos-filter-bar"
+            role="group"
+            aria-label="Filter videos"
+        >
+            <button
+                type="button"
+                class="video-filter active"
+                data-filter="all"
+                aria-pressed="true"
+            >
+                All Videos
+            </button>
+
+            <button
+                type="button"
+                class="video-filter"
+                data-filter="free"
+                aria-pressed="false"
+            >
+                Free Videos
+            </button>
+
+            <button
+                type="button"
+                class="video-filter"
+                data-filter="paid"
+                aria-pressed="false"
+            >
+                Premium Videos
+            </button>
+        </div>
+
+        <div
+            class="videos-grid"
+            id="videos-grid"
+            aria-live="polite"
+            aria-label="ONLYSMITH video gallery"
+        >
+            <div class="videos-loading">
+                Loading ONLYSMITH videos...
+            </div>
+        </div>
+
+        <div class="videos-empty" id="videos-empty" hidden>
+            <h3>No Videos Available Yet</h3>
+            <p>New videos will appear here when they are published.</p>
+        </div>
+    </section>
+
+    <!-- MEMBERSHIP PROMOTION -->
+    <section class="videos-premium-section">
+        <div class="videos-premium-content">
+            <span>ONLYSMITH PREMIUM</span>
+
+            <h2>Get Access to All Premium Content</h2>
+
+            <p>
+                Become a monthly member and enjoy access to
+                all premium photos and videos while your
+                membership is active.
+            </p>
+
+            <a href="membership.html">Explore Membership →</a>
+        </div>
+    </section>
+
+    <!-- VIDEO VIEWER -->
+    <div
+        class="video-viewer"
+        id="video-viewer"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Video player"
+        aria-hidden="true"
+        hidden
+    >
+        <div class="video-viewer-content">
+            <button
+                type="button"
+                class="video-viewer-close"
+                id="video-viewer-close"
+                aria-label="Close video player"
+            >
+                ×
+            </button>
+
+            <video
+                id="video-player"
+                controls
+                playsinline
+                preload="metadata"
+            >
+                Your browser does not support video playback.
+            </video>
+
+            <div class="video-viewer-info">
+                <h3 id="video-viewer-title">ONLYSMITH Video</h3>
+                <p id="video-viewer-description"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="videos-footer">
+        <a href="index.html" class="logo">ONLY<span>SMITH</span></a>
+
+        <p>
+            © <span id="videos-year"></span>
+            ONLYSMITH. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
+

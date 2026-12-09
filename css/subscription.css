@@ -1,0 +1,534 @@
+
+/* =========================================
+   ONLYSMITH
+   SUBSCRIPTION PAGE STYLES
+========================================= */
+
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #080b12;
+    color: #f5f7fb;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* HEADER */
+.subscription-header {
+    width: 100%;
+    min-height: 76px;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0d121d;
+    border-bottom: 1px solid #202a3a;
+}
+
+.brand {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.login-link {
+    color: #aebbd0;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.login-link:hover {
+    color: #3987ff;
+}
+
+/* HERO */
+.subscription-hero {
+    width: min(900px, 90%);
+    margin: 65px auto 45px;
+    text-align: center;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: #438dff;
+    background: rgba(57, 135, 255, 0.12);
+    border: 1px solid rgba(57, 135, 255, 0.25);
+    padding: 7px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.subscription-hero h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.subscription-hero p {
+    color: #9eabc0;
+    font-size: 16px;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* MEMBERSHIP PLAN */
+.membership-plan {
+    width: min(500px, 90%);
+    margin: 0 auto 65px;
+    padding: 35px;
+    background: #101827;
+    border: 1px solid #26364e;
+    border-radius: 18px;
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.25);
+}
+
+.plan-label {
+    display: inline-block;
+    color: #6da7ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 14px;
+}
+
+.plan-price {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+    margin-bottom: 12px;
+}
+
+.currency {
+    font-size: 25px;
+    color: #c8d5e8;
+}
+
+.plan-price strong {
+    font-size: 55px;
+    line-height: 1;
+}
+
+.period {
+    color: #9eabc0;
+    font-size: 14px;
+}
+
+.plan-description {
+    color: #aab7ca;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.plan-divider {
+    height: 1px;
+    background: #26364e;
+    border: none;
+    margin: 22px 0;
+}
+
+.benefits-list {
+    list-style: none;
+    margin-bottom: 28px;
+}
+
+.benefits-list li {
+    color: #d5deeb;
+    font-size: 14px;
+    margin: 13px 0;
+}
+
+.benefits-list li::before {
+    content: "✓";
+    color: #438dff;
+    font-weight: 800;
+    margin-right: 11px;
+}
+
+.subscribe-button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background: #2878ed;
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.subscribe-button:hover {
+    background: #1764d5;
+    transform: translateY(-2px);
+}
+
+.approval-note {
+    color: #8f9db2;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 17px;
+}
+
+/* PAYMENT SECTION */
+.payment-section {
+    width: min(850px, 90%);
+    margin: 0 auto 70px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: clamp(25px, 4vw, 34px);
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #9eabc0;
+    font-size: 14px;
+}
+
+/* PAYMENT INSTRUCTIONS */
+.payment-instructions {
+    background: #101827;
+    border: 1px solid #26364e;
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 25px;
+}
+
+.instruction-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 23px;
+}
+
+.instruction-item:last-child {
+    margin-bottom: 0;
+}
+
+.step-number {
+    min-width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(57, 135, 255, 0.15);
+    color: #68a2ff;
+    border-radius: 50%;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.instruction-item h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.instruction-item p {
+    color: #9eabc0;
+    font-size: 13px;
+}
+
+/* BITCOIN WALLET */
+.bitcoin-wallet {
+    background: #101827;
+    border: 1px solid #26364e;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.wallet-heading {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.wallet-address-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px;
+    background: #080d17;
+    border: 1px solid #2a3b54;
+    border-radius: 8px;
+}
+
+.wallet-address-box input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #dce8f8;
+    font-size: 13px;
+}
+
+.wallet-address-box input::placeholder {
+    color: #66758c;
+}
+
+.wallet-address-box button {
+    padding: 9px 15px;
+    background: #2878ed;
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.wallet-address-box button:hover {
+    background: #1764d5;
+}
+
+.wallet-warning {
+    color: #e5b96a;
+    font-size: 12px;
+    margin-top: 13px;
+}
+
+/* PAYMENT FORM */
+.payment-form-card {
+    background: #101827;
+    border: 1px solid #26364e;
+    border-radius: 14px;
+    padding: 30px;
+}
+
+.form-heading {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.payment-form-card > p {
+    color: #9eabc0;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 21px;
+}
+
+.form-group label {
+    display: block;
+    color: #dce5f2;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    background: #080d17;
+    border: 1px solid #2a3b54;
+    border-radius: 8px;
+    outline: none;
+    color: #ffffff;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #3987ff;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #68778d;
+}
+
+.form-group input[readonly] {
+    color: #6da7ff;
+    font-weight: 700;
+    cursor: not-allowed;
+}
+
+.form-group textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+.payment-confirmation {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #aebbd0;
+    font-size: 13px;
+    margin: 20px 0 25px;
+}
+
+.payment-confirmation input {
+    width: 16px;
+    height: 16px;
+    margin-top: 3px;
+    accent-color: #2878ed;
+    flex-shrink: 0;
+}
+
+/* SUBMIT BUTTON */
+.submit-payment-button {
+    width: 100%;
+    padding: 15px;
+    background: #2878ed;
+    border: none;
+    border-radius: 9px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    transition: background 0.3s ease;
+}
+
+.submit-payment-button:hover {
+    background: #1764d5;
+}
+
+.submit-payment-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* PAYMENT MESSAGE */
+.payment-message {
+    display: none;
+    margin-top: 18px;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.payment-message.success {
+    display: block;
+    color: #8bd6ad;
+    background: rgba(46, 160, 98, 0.12);
+    border: 1px solid rgba(46, 160, 98, 0.3);
+}
+
+.payment-message.error {
+    display: block;
+    color: #ff9b9b;
+    background: rgba(220, 65, 65, 0.12);
+    border: 1px solid rgba(220, 65, 65, 0.3);
+}
+
+/* ALREADY A MEMBER */
+.already-member {
+    text-align: center;
+    margin-top: 30px;
+    color: #9eabc0;
+    font-size: 14px;
+}
+
+.already-member a {
+    color: #6da7ff;
+    font-weight: 700;
+}
+
+.already-member a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+.subscription-footer {
+    padding: 25px 7%;
+    text-align: center;
+    border-top: 1px solid #202a3a;
+    background: #0d121d;
+    color: #8290a5;
+    font-size: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    .subscription-header {
+        padding: 16px 5%;
+        min-height: 65px;
+    }
+
+    .brand {
+        font-size: 20px;
+    }
+
+    .login-link {
+        font-size: 12px;
+    }
+
+    .subscription-hero {
+        margin-top: 45px;
+    }
+
+    .subscription-hero p {
+        font-size: 14px;
+    }
+
+    .membership-plan {
+        padding: 25px 20px;
+    }
+
+    .plan-price strong {
+        font-size: 46px;
+    }
+
+    .payment-instructions,
+    .bitcoin-wallet,
+    .payment-form-card {
+        padding: 20px 16px;
+    }
+
+    .wallet-address-box {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .wallet-address-box input {
+        width: 100%;
+        padding: 5px 0;
+    }
+
+    .wallet-address-box button {
+        width: 100%;
+    }
+
+    .instruction-item {
+        gap: 11px;
+    }
+
+    .instruction-item p {
+        font-size: 12px;
+    }
+}
+
+

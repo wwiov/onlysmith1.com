@@ -1,0 +1,831 @@
+
+/* =========================================
+   ONLYSMITH
+   MEMBERSHIP.CSS — PREMIUM MEMBERSHIP PAGE
+========================================= */
+
+
+/* =========================================
+   1. PAGE VARIABLES
+========================================= */
+
+.membership-page {
+    --membership-bg: #09090d;
+    --membership-surface: #12121b;
+    --membership-card: #181824;
+    --membership-border: rgba(255, 255, 255, 0.09);
+    --membership-text: #ffffff;
+    --membership-muted: #a4a4b8;
+    --membership-blue: #258bff;
+    --membership-purple: #874cff;
+
+    margin: 0;
+    background: var(--membership-bg);
+    color: var(--membership-text);
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+.membership-page * {
+    box-sizing: border-box;
+}
+
+.membership-page a {
+    text-decoration: none;
+}
+
+.membership-page button {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+.membership-page .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(9, 9, 13, 0.96);
+    border-bottom: 1px solid var(--membership-border);
+    backdrop-filter: blur(15px);
+}
+
+.membership-page .header-container {
+    width: min(1200px, 92%);
+    min-height: 76px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.membership-page .logo {
+    color: white;
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    white-space: nowrap;
+}
+
+.membership-page .logo span {
+    color: var(--membership-blue);
+}
+
+.membership-page .main-navigation {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.membership-page .main-navigation a {
+    color: #b8b8c9;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.membership-page .main-navigation a:hover,
+.membership-page .main-navigation a.active {
+    color: var(--membership-blue);
+}
+
+.membership-page .membership-back-link {
+    padding: 11px 16px;
+    color: white;
+    border: 1px solid var(--membership-border);
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.membership-page .membership-back-link:hover {
+    background: var(--membership-card);
+    border-color: var(--membership-blue);
+}
+
+
+/* =========================================
+   3. MEMBERSHIP HERO
+========================================= */
+
+.membership-page .membership-hero {
+    position: relative;
+    min-height: 500px;
+    padding: 100px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 20% 30%,
+            rgba(37, 139, 255, 0.20),
+            transparent 40%
+        ),
+        radial-gradient(
+            circle at 80% 70%,
+            rgba(135, 76, 255, 0.20),
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            #151323,
+            #09090d
+        );
+}
+
+.membership-page .membership-hero::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    top: -250px;
+    left: -120px;
+    background: rgba(37, 139, 255, 0.12);
+    border-radius: 50%;
+    filter: blur(90px);
+}
+
+.membership-page .membership-hero::after {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    right: -120px;
+    bottom: -250px;
+    background: rgba(135, 76, 255, 0.13);
+    border-radius: 50%;
+    filter: blur(90px);
+}
+
+.membership-page .membership-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(9, 9, 13, 0.15),
+        rgba(9, 9, 13, 0.35)
+    );
+}
+
+.membership-page .membership-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+}
+
+.membership-page .membership-eyebrow,
+.membership-page .membership-section-label {
+    display: inline-block;
+    color: var(--membership-blue);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.membership-page .membership-hero h1 {
+    margin: 22px 0;
+    color: white;
+    font-size: clamp(37px, 6vw, 65px);
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+.membership-page .membership-hero h1 span {
+    display: block;
+    color: var(--membership-blue);
+}
+
+.membership-page .membership-hero p {
+    max-width: 620px;
+    margin: auto;
+    color: var(--membership-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.membership-page .membership-hero-button {
+    display: inline-flex;
+    margin-top: 32px;
+    padding: 15px 25px;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: linear-gradient(
+        110deg,
+        var(--membership-blue),
+        var(--membership-purple)
+    );
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 800;
+    transition: 0.25s ease;
+}
+
+.membership-page .membership-hero-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(37, 139, 255, 0.22);
+}
+
+
+/* =========================================
+   4. MEMBERSHIP INTRODUCTION
+========================================= */
+
+.membership-page .membership-intro {
+    width: min(850px, 92%);
+    margin: 90px auto 45px;
+    text-align: center;
+}
+
+.membership-page .membership-intro h2 {
+    margin: 18px 0;
+    color: white;
+    font-size: clamp(27px, 4vw, 39px);
+    line-height: 1.3;
+    font-weight: 900;
+}
+
+.membership-page .membership-intro h2 span {
+    color: var(--membership-blue);
+}
+
+.membership-page .membership-intro p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--membership-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   5. MEMBERSHIP BENEFITS
+========================================= */
+
+.membership-page .membership-benefits {
+    width: min(1150px, 92%);
+    margin: 55px auto 100px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.membership-page .membership-benefit-card {
+    padding: 35px 25px;
+    text-align: center;
+    background: var(--membership-card);
+    border: 1px solid var(--membership-border);
+    border-radius: 14px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.membership-page .membership-benefit-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(37, 139, 255, 0.55);
+}
+
+.membership-page .membership-benefit-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: linear-gradient(
+        135deg,
+        var(--membership-blue),
+        var(--membership-purple)
+    );
+    border-radius: 18px;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.membership-page .membership-benefit-card h3 {
+    margin: 0 0 13px;
+    color: white;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.membership-page .membership-benefit-card p {
+    margin: 0;
+    color: var(--membership-muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   6. MEMBERSHIP PLAN SECTION
+========================================= */
+
+.membership-page .membership-plan-section {
+    width: min(1150px, 92%);
+    margin: 0 auto 110px;
+    padding: 75px 20px;
+    display: flex;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            circle at 20% 50%,
+            rgba(37, 139, 255, 0.12),
+            transparent 40%
+        ),
+        radial-gradient(
+            circle at 80% 50%,
+            rgba(135, 76, 255, 0.12),
+            transparent 40%
+        ),
+        #10101a;
+
+    border: 1px solid var(--membership-border);
+    border-radius: 18px;
+}
+
+.membership-page .membership-plan-card {
+    width: min(470px, 100%);
+    padding: 35px;
+    background: var(--membership-card);
+    border: 1px solid rgba(135, 76, 255, 0.35);
+    border-radius: 16px;
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.25);
+}
+
+.membership-page .membership-plan-top {
+    text-align: center;
+}
+
+.membership-page .membership-plan-label {
+    display: inline-block;
+    padding: 8px 13px;
+    color: #c4a5ff;
+    background: rgba(135, 76, 255, 0.13);
+    border: 1px solid rgba(135, 76, 255, 0.2);
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.membership-page .membership-crown {
+    margin: 24px 0 10px;
+    color: #b99aff;
+    font-size: 48px;
+}
+
+.membership-page .membership-plan-top h2 {
+    margin: 10px 0;
+    color: white;
+    font-size: 26px;
+    font-weight: 900;
+}
+
+.membership-page .membership-plan-top p {
+    margin: 0;
+    color: var(--membership-muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.membership-page .membership-plan-divider {
+    height: 1px;
+    margin: 28px 0;
+    background: var(--membership-border);
+}
+
+.membership-page .membership-plan-features {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.membership-page .membership-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #e5e5f0;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.membership-page .membership-feature span {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #38e99b;
+    background: rgba(56, 233, 155, 0.12);
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.membership-page .membership-duration {
+    margin-top: 30px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    background: rgba(37, 139, 255, 0.09);
+    border: 1px solid rgba(37, 139, 255, 0.2);
+    border-radius: 10px;
+}
+
+.membership-page .membership-duration strong {
+    color: var(--membership-blue);
+    font-size: 29px;
+    font-weight: 900;
+}
+
+.membership-page .membership-duration span {
+    color: var(--membership-muted);
+    font-size: 11px;
+    text-align: center;
+}
+
+.membership-page .membership-join-button {
+    width: 100%;
+    min-height: 50px;
+    margin-top: 25px;
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: linear-gradient(
+        110deg,
+        var(--membership-blue),
+        var(--membership-purple)
+    );
+    border-radius: 8px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 900;
+    transition: 0.25s ease;
+}
+
+.membership-page .membership-join-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(37, 139, 255, 0.22);
+}
+
+.membership-page .membership-plan-note {
+    margin: 17px 0 0;
+    color: var(--membership-muted);
+    font-size: 10px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+
+/* =========================================
+   7. PAYMENT INFORMATION
+========================================= */
+
+.membership-page .membership-payment-info {
+    width: min(1000px, 92%);
+    margin: 0 auto 100px;
+}
+
+.membership-page .membership-payment-content {
+    text-align: center;
+}
+
+.membership-page .membership-payment-content h2 {
+    margin: 17px 0;
+    color: white;
+    font-size: clamp(27px, 4vw, 38px);
+    font-weight: 900;
+}
+
+.membership-page .membership-payment-content h2 span {
+    color: var(--membership-blue);
+}
+
+.membership-page .membership-payment-content > p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--membership-muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.membership-page .membership-payment-steps {
+    margin-top: 45px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    text-align: left;
+}
+
+.membership-page .membership-payment-step {
+    padding: 25px;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    background: var(--membership-card);
+    border: 1px solid var(--membership-border);
+    border-radius: 12px;
+    transition: border-color 0.25s ease;
+}
+
+.membership-page .membership-payment-step:hover {
+    border-color: rgba(37, 139, 255, 0.5);
+}
+
+.membership-page .step-number {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: linear-gradient(
+        135deg,
+        var(--membership-blue),
+        var(--membership-purple)
+    );
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.membership-page .membership-payment-step h3 {
+    margin: 2px 0 9px;
+    color: white;
+    font-size: 14px;
+}
+
+.membership-page .membership-payment-step p {
+    margin: 0;
+    color: var(--membership-muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   8. MEMBERSHIP NOTICE
+========================================= */
+
+.membership-page .membership-notice {
+    width: min(1000px, 92%);
+    margin: 0 auto 90px;
+    padding: 35px;
+    background: rgba(135, 76, 255, 0.08);
+    border: 1px solid rgba(135, 76, 255, 0.22);
+    border-radius: 13px;
+}
+
+.membership-page .membership-notice-content h3 {
+    margin: 0 0 16px;
+    color: white;
+    font-size: 18px;
+}
+
+.membership-page .membership-notice-content p {
+    margin: 0 0 12px;
+    color: var(--membership-muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.membership-page .membership-support-link {
+    display: inline-flex;
+    margin-top: 12px;
+    padding: 12px 18px;
+    color: white;
+    background: linear-gradient(
+        110deg,
+        var(--membership-blue),
+        var(--membership-purple)
+    );
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 800;
+    transition: 0.25s ease;
+}
+
+.membership-page .membership-support-link:hover {
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   9. FOOTER
+========================================= */
+
+.membership-page .membership-footer {
+    min-height: 180px;
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #08080c;
+    border-top: 1px solid var(--membership-border);
+    text-align: center;
+}
+
+.membership-page .membership-footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.membership-page .membership-footer .logo {
+    font-size: 22px;
+}
+
+.membership-page .membership-footer p {
+    margin: 0;
+    color: #77778b;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   10. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .membership-page .header-container {
+        gap: 15px;
+    }
+
+    .membership-page .main-navigation {
+        gap: 13px;
+    }
+
+    .membership-page .main-navigation a {
+        font-size: 11px;
+    }
+
+    .membership-page .membership-benefits {
+        gap: 14px;
+    }
+
+    .membership-page .membership-benefit-card {
+        padding: 28px 18px;
+    }
+
+}
+
+
+/* =========================================
+   11. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .membership-page .header-container {
+        min-height: 65px;
+        width: 94%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 12px 0;
+    }
+
+    .membership-page .logo {
+        font-size: 20px;
+    }
+
+    .membership-page .membership-back-link {
+        padding: 9px 11px;
+        font-size: 10px;
+    }
+
+    .membership-page .main-navigation {
+        width: 100%;
+        padding: 5px 0;
+        display: flex;
+        justify-content: flex-start;
+        gap: 20px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .membership-page .main-navigation::-webkit-scrollbar {
+        display: none;
+    }
+
+    .membership-page .main-navigation a {
+        flex-shrink: 0;
+        font-size: 11px;
+    }
+
+    .membership-page .membership-hero {
+        min-height: 390px;
+        padding: 75px 18px;
+    }
+
+    .membership-page .membership-hero h1 {
+        font-size: 39px;
+        letter-spacing: -1px;
+    }
+
+    .membership-page .membership-hero p {
+        font-size: 13px;
+    }
+
+    .membership-page .membership-intro {
+        margin-top: 65px;
+    }
+
+    .membership-page .membership-benefits {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-bottom: 70px;
+    }
+
+    .membership-page .membership-benefit-card {
+        padding: 30px 22px;
+    }
+
+    .membership-page .membership-plan-section {
+        width: 94%;
+        margin-bottom: 75px;
+        padding: 35px 12px;
+    }
+
+    .membership-page .membership-plan-card {
+        padding: 25px 19px;
+    }
+
+    .membership-page .membership-plan-top h2 {
+        font-size: 23px;
+    }
+
+    .membership-page .membership-payment-info {
+        margin-bottom: 70px;
+    }
+
+    .membership-page .membership-payment-steps {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .membership-page .membership-payment-step {
+        padding: 20px 16px;
+    }
+
+    .membership-page .membership-notice {
+        margin-bottom: 65px;
+        padding: 25px 19px;
+    }
+
+    .membership-page .membership-notice-content h3 {
+        font-size: 16px;
+    }
+
+}
+
+
+/* =========================================
+   12. SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .membership-page .membership-hero h1 {
+        font-size: 33px;
+    }
+
+    .membership-page .membership-plan-card {
+        padding: 22px 15px;
+    }
+
+    .membership-page .membership-feature {
+        font-size: 11px;
+    }
+
+    .membership-page .membership-payment-step {
+        gap: 12px;
+    }
+
+    .membership-page .step-number {
+        width: 34px;
+        height: 34px;
+        font-size: 10px;
+    }
+
+}
+

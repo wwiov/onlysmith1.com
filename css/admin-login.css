@@ -1,0 +1,164 @@
+/* =========================================
+   ONLYSMITH ADMIN LOGIN
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    font-family: Arial, sans-serif;
+
+    background: #08090d;
+    color: #fff;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+
+    padding: 38px 30px;
+
+    background: #141923;
+
+    border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 16px;
+
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+.login-logo {
+    text-align: center;
+
+    font-size: 28px;
+    font-weight: 800;
+
+    margin-bottom: 35px;
+}
+
+.login-logo span {
+    color: #268cff;
+}
+
+.login-container h1 {
+    text-align: center;
+
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #969eae;
+    font-size: 13px;
+
+    text-align: center;
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+}
+
+#admin-login-form {
+    display: flex;
+    flex-direction: column;
+}
+
+#admin-login-form label {
+    font-size: 13px;
+    font-weight: 600;
+
+    margin-bottom: 9px;
+}
+
+#admin-login-form input {
+    width: 100%;
+
+    padding: 15px;
+
+    background: #0b0f17;
+    color: #fff;
+
+    border: 1px solid #303747;
+    border-radius: 8px;
+
+    outline: none;
+
+    margin-bottom: 22px;
+}
+
+#admin-login-form input:focus {
+    border-color: #268cff;
+}
+
+#login-btn {
+    width: 100%;
+
+    padding: 15px;
+
+    background: #268cff;
+    color: #fff;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#login-btn:hover {
+    background: #1165c9;
+}
+
+#login-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#login-message {
+    font-size: 12px;
+    text-align: center;
+
+    line-height: 1.6;
+    margin-top: 17px;
+}
+
+.back-home {
+    display: block;
+
+    text-align: center;
+
+    margin-top: 28px;
+
+    color: #268cff;
+    font-size: 13px;
+
+    text-decoration: none;
+}
+
+.back-home:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+
+    .login-container {
+        padding: 30px 22px;
+    }
+
+    .login-container h1 {
+        font-size: 21px;
+    }
+
+}

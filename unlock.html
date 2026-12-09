@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Unlock Premium Content | ONLYSMITH</title>
+
+    <meta name="description" content="Enter your approved ONLYSMITH unlock code to access your purchased premium content.">
+
+    <link rel="stylesheet" href="css/unlock.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="unlock-header">
+        <a href="index.html" class="brand-logo">
+            ONLY<span>SMITH</span>
+        </a>
+
+        <a href="index.html" class="home-link">
+            Back Home
+        </a>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="unlock-main">
+
+        <section class="unlock-container">
+
+            <div class="unlock-icon">
+                <span>🔐</span>
+            </div>
+
+            <span class="unlock-label">PREMIUM ACCESS</span>
+
+            <h1>Unlock Your Content</h1>
+
+            <p class="unlock-description">
+                Enter the unique unlock code sent to you after your
+                Bitcoin payment has been verified.
+            </p>
+
+
+            <!-- PURCHASE INFORMATION -->
+            <div class="purchase-info">
+
+                <div class="info-icon">✦</div>
+
+                <div>
+                    <h3>Ready to unlock?</h3>
+
+                    <p>
+                        Make sure you enter the correct code
+                        provided by ONLYSMITH.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- UNLOCK FORM -->
+            <form id="unlock-form">
+
+                <label for="unlock-code">
+                    Your Unlock Code
+                </label>
+
+                <div class="code-input-wrapper">
+
+                    <input
+                        type="text"
+                        id="unlock-code"
+                        name="unlockCode"
+                        placeholder="Enter your unlock code"
+                        autocomplete="off"
+                        maxlength="64"
+                        required
+                    >
+
+                </div>
+
+                <button
+                    type="submit"
+                    id="unlock-button"
+                >
+                    <span class="button-text">
+                        Verify & Unlock
+                    </span>
+
+                    <span class="button-loader" hidden>
+                        Verifying...
+                    </span>
+                </button>
+
+            </form>
+
+
+            <!-- STATUS MESSAGE -->
+            <div
+                id="unlock-message"
+                class="unlock-message"
+                role="status"
+                aria-live="polite"
+                hidden
+            ></div>
+
+
+            <!-- HELP -->
+            <div class="unlock-help">
+
+                <h3>Need help?</h3>
+
+                <p>
+                    If your payment has been approved but you
+                    haven't received your unlock code, please
+                    contact our support team.
+                </p>
+
+                <a href="contact.html">
+                    Contact Support →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECURITY INFORMATION -->
+        <div class="security-note">
+
+            <span>🛡️</span>
+
+            Your unlock code is verified securely.
+            Never share your private access code with others.
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="unlock-footer">
+
+        <p>
+            &copy; <span id="current-year"></span>
+            ONLYSMITH. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script type="module" src="js/unlock.js"></script>
+
+</body>
+</html>
+

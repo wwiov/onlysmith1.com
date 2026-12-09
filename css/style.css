@@ -1,0 +1,1494 @@
+/* =========================================
+   ONLYSMITH
+   MAIN STYLESHEET — STYLE.CSS
+========================================= */
+
+
+/* =========================================
+   1. GLOBAL VARIABLES
+========================================= */
+
+:root {
+    --bg: #08090d;
+    --bg-secondary: #101219;
+    --bg-card: #151923;
+    --bg-hover: #1c2230;
+
+    --blue: #268cff;
+    --blue-dark: #1165c9;
+    --blue-light: #63adff;
+
+    --white: #ffffff;
+    --text: #e8eaf0;
+    --muted: #969eae;
+
+    --border: rgba(255,255,255,0.09);
+
+    --green: #20d58a;
+    --red: #ff4e65;
+
+    --radius: 14px;
+    --transition: 0.3s ease;
+}
+
+
+/* =========================================
+   2. RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+section {
+    width: 100%;
+}
+
+
+/* =========================================
+   3. HEADER
+========================================= */
+
+.header {
+    width: 100%;
+    min-height: 75px;
+    padding: 0 6%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(8,9,13,0.96);
+    border-bottom: 1px solid var(--border);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: var(--white);
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+.desktop-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.desktop-nav a {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.desktop-nav a:hover,
+.desktop-nav a.active {
+    color: var(--blue);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.unlock-btn {
+    padding: 12px 19px;
+    background: var(--blue);
+    color: var(--white);
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: var(--transition);
+}
+
+.unlock-btn:hover {
+    background: var(--blue-dark);
+    transform: translateY(-2px);
+}
+
+.menu-toggle {
+    display: none;
+
+    color: var(--white);
+    background: transparent;
+
+    font-size: 26px;
+}
+
+
+/* =========================================
+   4. MOBILE NAVIGATION
+========================================= */
+
+.mobile-nav {
+    display: none;
+
+    position: absolute;
+    top: 75px;
+    left: 0;
+
+    width: 100%;
+    padding: 20px 6%;
+
+    background: #11141c;
+    border-bottom: 1px solid var(--border);
+
+    z-index: 999;
+}
+
+.mobile-nav a {
+    display: block;
+    padding: 15px 5px;
+
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.mobile-nav a:hover {
+    color: var(--blue);
+}
+
+.mobile-nav.show {
+    display: block;
+}
+
+
+/* =========================================
+   5. AGE VERIFICATION
+========================================= */
+
+.age-overlay {
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(0,0,0,0.95);
+
+    z-index: 9999;
+}
+
+.age-box {
+    width: 100%;
+    max-width: 430px;
+
+    padding: 35px 28px;
+
+    text-align: center;
+
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+
+    border-radius: 18px;
+}
+
+.age-box h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.age-box p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+.age-box button {
+    width: 100%;
+    padding: 14px;
+
+    border-radius: 8px;
+
+    font-weight: 700;
+    font-size: 13px;
+
+    margin-bottom: 12px;
+}
+
+#age-confirm {
+    background: var(--blue);
+    color: var(--white);
+}
+
+#age-exit {
+    background: #252a35;
+    color: var(--white);
+}
+
+.age-box small {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+
+/* =========================================
+   6. COVER SECTION
+========================================= */
+
+.cover-section {
+    position: relative;
+
+    max-width: 1250px;
+    margin: auto;
+
+    padding: 0 25px;
+}
+
+.cover-image {
+    width: 100%;
+    height: 320px;
+
+    overflow: hidden;
+
+    border-radius: 0 0 16px 16px;
+
+    background: linear-gradient(
+        120deg,
+        #101c35,
+        #102d53,
+        #07101d
+    );
+}
+
+.cover-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-avatar {
+    width: 145px;
+    height: 145px;
+
+    position: absolute;
+    bottom: -65px;
+    left: 65px;
+
+    padding: 5px;
+
+    background: var(--bg);
+    border-radius: 50%;
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 3px solid var(--blue);
+}
+
+
+/* =========================================
+   7. PROFILE SECTION
+========================================= */
+
+.profile-section {
+    max-width: 1150px;
+    margin: auto;
+
+    padding: 85px 30px 35px;
+}
+
+.profile-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.profile-name h1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.profile-name p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.verified {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 20px;
+    height: 20px;
+
+    font-size: 12px;
+
+    background: var(--blue);
+    color: white;
+
+    border-radius: 50%;
+}
+
+.profile-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.follow-btn,
+.share-btn {
+    padding: 12px 22px;
+
+    border-radius: 8px;
+
+    font-weight: 700;
+    font-size: 13px;
+
+    transition: var(--transition);
+}
+
+.follow-btn {
+    background: var(--blue);
+    color: white;
+}
+
+.follow-btn:hover {
+    background: var(--blue-dark);
+}
+
+.share-btn {
+    background: var(--bg-card);
+    color: white;
+    border: 1px solid var(--border);
+}
+
+.share-btn:hover {
+    background: var(--bg-hover);
+}
+
+
+/* =========================================
+   8. PROFILE STATISTICS
+========================================= */
+
+.profile-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 45px;
+
+    padding: 27px 0;
+
+    border-bottom: 1px solid var(--border);
+    border-top: 1px solid var(--border);
+
+    margin-top: 30px;
+}
+
+.profile-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.profile-stats strong {
+    font-size: 21px;
+    font-weight: 800;
+    color: var(--white);
+}
+
+.profile-stats span {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+
+/* =========================================
+   9. BIOGRAPHY
+========================================= */
+
+.bio-section {
+    max-width: 700px;
+    padding: 28px 0;
+}
+
+.bio-section h2 {
+    font-size: 17px;
+    margin-bottom: 13px;
+}
+
+.bio-section p {
+    color: #b4bac7;
+    font-size: 14px;
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+.read-more {
+    background: transparent;
+    color: var(--blue);
+
+    margin-top: 12px;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   10. CREATOR STATUS
+========================================= */
+
+.creator-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 9px 14px;
+
+    background: rgba(38,140,255,0.09);
+    border: 1px solid rgba(38,140,255,0.2);
+
+    border-radius: 30px;
+
+    font-size: 11px;
+    color: var(--blue-light);
+}
+
+.online-dot {
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: var(--green);
+
+    box-shadow: 0 0 10px var(--green);
+}
+
+
+/* =========================================
+   11. CONTENT SECTIONS
+========================================= */
+
+.content-section {
+    max-width: 1150px;
+    margin: auto;
+
+    padding: 35px 30px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 12px;
+
+    margin-top: 7px;
+}
+
+.section-heading > a {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   12. LIVE STREAM
+========================================= */
+
+.live-label {
+    padding: 7px 13px;
+
+    color: white;
+    background: var(--red);
+
+    font-size: 10px;
+    font-weight: 800;
+
+    border-radius: 5px;
+}
+
+.live-card {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+
+    overflow: hidden;
+
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius);
+}
+
+.live-card > img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.live-card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    padding: 30px;
+}
+
+.live-card-content h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.live-card-content p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+}
+
+.primary-btn {
+    display: inline-block;
+
+    padding: 13px 22px;
+
+    color: white;
+    background: var(--blue);
+
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition: var(--transition);
+}
+
+.primary-btn:hover {
+    background: var(--blue-dark);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   13. PHOTO AND VIDEO GALLERY
+========================================= */
+
+.gallery-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 18px;
+}
+
+.media-card {
+    position: relative;
+
+    min-width: 0;
+
+    overflow: hidden;
+
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+
+    border-radius: 12px;
+
+    transition: var(--transition);
+}
+
+.media-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(38,140,255,0.5);
+}
+
+.media-card > img {
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+
+    transition: transform 0.4s ease;
+}
+
+.media-card:hover > img {
+    transform: scale(1.05);
+}
+
+.media-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 5px;
+
+    padding: 13px 11px;
+
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.free-label {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+
+    padding: 6px 10px;
+
+    background: var(--green);
+    color: #07150e;
+
+    font-size: 9px;
+    font-weight: 800;
+
+    border-radius: 5px;
+}
+
+.play-icon {
+    position: absolute;
+
+    top: 38%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(38,140,255,0.9);
+    color: white;
+
+    border-radius: 50%;
+    font-size: 17px;
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   14. LOCKED PREMIUM CONTENT
+========================================= */
+
+.locked-card > img {
+    filter: brightness(0.35);
+}
+
+.lock-overlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 15px;
+}
+
+.lock-overlay > span {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.lock-overlay p {
+    font-size: 12px;
+    font-weight: 700;
+
+    margin-bottom: 12px;
+}
+
+.lock-overlay a {
+    padding: 9px 17px;
+
+    background: var(--blue);
+    color: white;
+
+    border-radius: 6px;
+
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   15. MEMBERSHIP SECTION
+========================================= */
+
+.membership-section {
+    max-width: 1090px;
+
+    margin: 45px auto;
+    padding: 55px 25px;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at top,
+            rgba(38,140,255,0.18),
+            transparent 65%
+        ),
+        var(--bg-secondary);
+
+    border: 1px solid rgba(38,140,255,0.2);
+
+    border-radius: 18px;
+}
+
+.membership-section h2 {
+    font-size: 27px;
+    margin-bottom: 13px;
+}
+
+.membership-section p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin-bottom: 23px;
+}
+
+
+/* =========================================
+   16. FOOTER
+========================================= */
+
+.footer {
+    padding: 45px 20px;
+
+    text-align: center;
+
+    background: #0d0f15;
+
+    border-top: 1px solid var(--border);
+}
+
+.footer .logo {
+    margin-bottom: 12px;
+}
+
+.footer > p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    margin: 22px 0;
+}
+
+.footer-links a {
+    color: var(--muted);
+    font-size: 11px;
+
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--blue);
+}
+
+.footer .copyright {
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+
+    margin-top: 25px;
+}
+
+
+/* =========================================
+   17. RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .desktop-nav {
+        gap: 15px;
+    }
+
+    .desktop-nav a {
+        font-size: 12px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .cover-image {
+        height: 260px;
+    }
+
+    .media-card > img {
+        height: 210px;
+    }
+
+}
+
+
+/* =========================================
+   18. RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .header {
+        min-height: 65px;
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .desktop-nav {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .unlock-btn {
+        padding: 10px 12px;
+        font-size: 10px;
+    }
+
+    .mobile-nav {
+        top: 65px;
+    }
+
+    .cover-section {
+        padding: 0;
+    }
+
+    .cover-image {
+        height: 190px;
+        border-radius: 0;
+    }
+
+    .profile-avatar {
+        width: 105px;
+        height: 105px;
+
+        left: 22px;
+        bottom: -48px;
+    }
+
+    .profile-section {
+        padding: 65px 20px 25px;
+    }
+
+    .profile-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .profile-name h1 {
+        font-size: 23px;
+    }
+
+    .profile-actions {
+        width: 100%;
+    }
+
+    .profile-actions button {
+        flex: 1;
+    }
+
+    .profile-stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+
+        gap: 22px 10px;
+
+        margin-top: 22px;
+    }
+
+    .profile-stats strong {
+        font-size: 17px;
+    }
+
+    .profile-stats span {
+        font-size: 10px;
+    }
+
+    .content-section {
+        padding: 25px 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 18px;
+    }
+
+    .live-card {
+        grid-template-columns: 1fr;
+    }
+
+    .live-card > img {
+        height: 210px;
+    }
+
+    .live-card-content {
+        padding: 22px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .media-card > img {
+        height: 190px;
+    }
+
+    .media-info {
+        font-size: 9px;
+        padding: 11px 8px;
+    }
+
+    .membership-section {
+        margin: 30px 15px;
+        padding: 40px 18px;
+    }
+
+    .membership-section h2 {
+        font-size: 22px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+}
+
+
+/* =========================================
+   19. SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .header {
+        padding: 0 12px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .unlock-btn {
+        padding: 9px;
+        font-size: 9px;
+    }
+
+    .profile-name h1 {
+        font-size: 20px;
+    }
+
+    .gallery-grid {
+        gap: 9px;
+    }
+
+    .media-card > img {
+        height: 160px;
+    }
+
+    .profile-stats {
+        gap: 18px 5px;
+    }
+
+}
+
+
+/* =========================================
+   END OF MAIN STYLESHEET
+========================================= */
+
+
+/* =========================================
+   ONLYSMITH
+   CHAT & BOOKING PROMO SECTIONS
+========================================= */
+
+
+/* =========================================
+   1. CHAT PROMO SECTION
+========================================= */
+
+.chat-promo-section,
+.booking-promo-section {
+    width: 100%;
+    margin: 45px auto;
+}
+
+.chat-promo-card,
+.booking-promo-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    width: 100%;
+    min-height: 230px;
+    padding: 38px;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            120deg,
+            #171923 0%,
+            #11131c 55%,
+            #17172b 100%
+        );
+    border: 1px solid rgba(70, 130, 255, 0.22);
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.22);
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.chat-promo-card:hover,
+.booking-promo-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(50, 140, 255, 0.65);
+    box-shadow: 0 20px 50px rgba(20, 100, 255, 0.12);
+}
+
+
+/* =========================================
+   2. CHAT ICON
+========================================= */
+
+.chat-promo-icon,
+.booking-promo-icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    background: linear-gradient(135deg, #278bff, #6650ff);
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(39, 139, 255, 0.25);
+}
+
+.chat-promo-icon span,
+.booking-promo-icon span {
+    font-size: 34px;
+}
+
+
+/* =========================================
+   3. CHAT CONTENT
+========================================= */
+
+.chat-promo-content,
+.booking-promo-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.chat-promo-label,
+.booking-promo-label {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #4298ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.chat-promo-content h2,
+.booking-promo-content h2 {
+    margin: 0 0 12px;
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.chat-promo-content p,
+.booking-promo-content p {
+    max-width: 550px;
+    margin: 0 0 23px;
+    color: #aeb8cc;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   4. PROMO BUTTONS
+========================================= */
+
+.chat-promo-content .primary-btn,
+.booking-promo-content .primary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0 24px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #258cff, #5365ff);
+    border: none;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.chat-promo-content .primary-btn:hover,
+.booking-promo-content .primary-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(39, 139, 255, 0.3);
+}
+
+
+/* =========================================
+   5. CHAT DECORATION
+========================================= */
+
+.chat-promo-decoration {
+    position: absolute;
+    top: 50%;
+    right: 45px;
+    transform: translateY(-50%);
+    color: rgba(70, 130, 255, 0.09);
+    font-size: 150px;
+    pointer-events: none;
+    user-select: none;
+}
+
+
+/* =========================================
+   6. BOOKING CARD
+========================================= */
+
+.booking-promo-card {
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(109, 75, 255, 0.13),
+            transparent 35%
+        ),
+        linear-gradient(
+            120deg,
+            #171923,
+            #12121d
+        );
+    border-color: rgba(133, 103, 255, 0.25);
+}
+
+.booking-promo-card:hover {
+    border-color: rgba(133, 103, 255, 0.7);
+}
+
+.booking-promo-icon {
+    background: linear-gradient(135deg, #7957ff, #bd55e8);
+    box-shadow: 0 8px 25px rgba(145, 80, 255, 0.25);
+}
+
+.booking-promo-label {
+    color: #b18aff;
+}
+
+.booking-promo-content .primary-btn {
+    background: linear-gradient(135deg, #7957ff, #a64fe8);
+}
+
+.booking-promo-content .primary-btn:hover {
+    box-shadow: 0 8px 22px rgba(145, 80, 255, 0.3);
+}
+
+
+/* =========================================
+   7. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+
+    .chat-promo-section,
+    .booking-promo-section {
+        margin: 30px auto;
+    }
+
+    .chat-promo-card,
+    .booking-promo-card {
+        gap: 20px;
+        min-height: auto;
+        padding: 27px 22px;
+        border-radius: 16px;
+    }
+
+    .chat-promo-icon,
+    .booking-promo-icon {
+        width: 60px;
+        height: 60px;
+        border-radius: 17px;
+    }
+
+    .chat-promo-icon span,
+    .booking-promo-icon span {
+        font-size: 28px;
+    }
+
+    .chat-promo-content h2,
+    .booking-promo-content h2 {
+        font-size: 22px;
+    }
+
+    .chat-promo-content p,
+    .booking-promo-content p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .chat-promo-decoration {
+        right: 15px;
+        font-size: 100px;
+    }
+}
+
+
+/* =========================================
+   8. SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 480px) {
+
+    .chat-promo-card,
+    .booking-promo-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        padding: 24px 19px;
+    }
+
+    .chat-promo-content h2,
+    .booking-promo-content h2 {
+        font-size: 21px;
+    }
+
+    .chat-promo-content p,
+    .booking-promo-content p {
+        font-size: 12px;
+    }
+
+    .chat-promo-content .primary-btn,
+    .booking-promo-content .primary-btn {
+        width: 100%;
+    }
+
+    .chat-promo-decoration {
+        top: 25px;
+        right: 15px;
+        transform: none;
+        font-size: 75px;
+    }
+
+}
+
+
+/* =====================================
+   LIKE BUTTON
+===================================== */
+
+#like-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 11px 22px;
+    min-width: 110px;
+
+    background: #111827;
+    color: #ffffff;
+
+    border: 1px solid #2563eb;
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+#like-btn:hover {
+    background: #2563eb;
+    border-color: #2563eb;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.25);
+}
+
+/* LIKED STATE */
+#like-btn.liked {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+}
+
+/* HOVER WHEN LIKED */
+#like-btn.liked:hover {
+    background: #1d4ed8;
+}
+
+/* CLICK EFFECT */
+#like-btn:active {
+    transform: scale(0.96);
+}
+
+/* KEYBOARD ACCESSIBILITY */
+#like-btn:focus-visible {
+    outline: 3px solid rgba(59, 130, 246, 0.45);
+    outline-offset: 3px;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    #like-btn {
+        padding: 10px 18px;
+        font-size: 13px;
+    }
+}
+
+/* =====================================
+   ONLYSMITH — HOMEPAGE VIDEO CARD SIZE
+===================================== */
+
+#home-video-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 210px));
+    gap: 20px;
+    align-items: start;
+}
+
+#home-video-gallery .media-card {
+    width: 100%;
+    max-width: 210px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+#home-video-gallery .media-card video {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    background: #000;
+}
+
+/* Responsive sizing */
+@media (max-width: 600px) {
+    #home-video-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    #home-video-gallery .media-card {
+        max-width: none;
+    }
+
+    #home-video-gallery .media-card video {
+        height: 220px;
+    }
+}
+
